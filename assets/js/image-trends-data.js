@@ -167,5 +167,14 @@ var IMAGE_TRENDS = [
     prompt: "Repaint this photo as a loose watercolor portrait: soft transparent washes, colors blooming and bleeding at the edges, a few confident pencil sketch lines showing through, areas of untouched white paper, and visible cold-press paper texture. Keep the palette fresh and light with deeper pigment only around the eyes and hair. Keep the person's face, pose and outfit recognizable from the original photo.",
     tags: ["Painting", "Watercolor", "Fine Art", "Portrait"],
     sort_order: 18
+  },
+  {
+    id: "trend-snowy-winter-drama",
+    theme: "Snowy Winter Drama Portrait",
+    description: "Soft falling snow, cool blue light and a wistful cold-weather glow, like a still from a winter romance drama.",
+    image_url: "/assets/img/trends/trend-snowy-winter-drama.webp",
+    prompt: "Transform this photo into a dreamy winter drama portrait: fine snow drifting gently through the air, cool blue-toned ambient light balanced with a soft warm glow on the skin, a softly blurred snowy street or frosted window lit by streetlamps in the background, and a wistful, cinematic cold-weather mood. Keep the subject's face, pose, and outfit exactly as in the original photo.",
+    tags: ["Winter", "Snow", "Cinematic", "Portrait"],
+    sort_order: 19
   }
 ];
