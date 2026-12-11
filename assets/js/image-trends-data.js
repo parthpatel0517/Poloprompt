@@ -167,5 +167,14 @@ var IMAGE_TRENDS = [
     prompt: "Repaint this photo as a loose watercolor portrait: soft transparent washes, colors blooming and bleeding at the edges, a few confident pencil sketch lines showing through, areas of untouched white paper, and visible cold-press paper texture. Keep the palette fresh and light with deeper pigment only around the eyes and hair. Keep the person's face, pose and outfit recognizable from the original photo.",
     tags: ["Painting", "Watercolor", "Fine Art", "Portrait"],
     sort_order: 18
+  },
+  {
+    id: "trend-caricature-roast",
+    theme: "Job Caricature Portrait",
+    description: "An oversized head, bright comic-ink lines, and a couple of sight gags about your job or hobbies — the playful 'roast me' caricature everyone on ChatGPT is testing on themselves right now.",
+    image_url: "https://picsum.photos/seed/poloprompt-caricature-roast/640/480",
+    prompt: "Turn this photo into a bold hand-drawn caricature portrait: enlarge the head and eyes while shrinking the body into a small cartoon frame, use clean thick ink outlines, flat bright colors, and playful exaggerated proportions. Add two or three small props or background details that gently poke fun at the person's job, hobbies, or personality, on a simple plain-colored background with cheerful lighting. Keep the person's face, hairstyle, and outfit recognizable from the original photo.",
+    tags: ["Caricature", "Illustration", "Comedy", "Portrait"],
+    sort_order: 19
   }
 ];
