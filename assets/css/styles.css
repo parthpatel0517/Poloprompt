@@ -401,6 +401,22 @@ pre.output-block{
 .prose pre.output-block{margin:1.2em 0 1.4em}
 .prose code{background:var(--surface-2);border:1px solid var(--border);padding:1px 6px;border-radius:6px;font-family:var(--font-mono);font-size:.88em}
 
+.post-byline{font-size:.88rem;color:var(--text-muted)!important;margin:-.3em 0 1.6em}
+.author-box{border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);padding:16px 18px;margin-top:2em}
+.author-box p{margin:6px 0 0}
+.prose figure{margin:1.4em 0}
+.prose figure img{max-width:100%;height:auto;border-radius:var(--radius-sm)}
+.prose figcaption{font-size:.85rem;color:var(--text-muted);margin-top:6px}
+
+/* ---------- Prompt test runs ---------- */
+.prompt-example{border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px;margin:14px 0;min-width:0}
+.prompt-example summary{cursor:pointer;font-weight:600;font-size:.92rem}
+.prompt-example summary::marker{color:var(--brand)}
+.prompt-example h4{margin:14px 0 6px;font-size:.88rem}
+.prompt-example ul{padding-left:1.2em;margin:0;font-size:.88rem}
+.prompt-example li{margin-bottom:.4em}
+.prompt-example pre.output-block{margin:8px 0 0;max-height:420px}
+
 /* ---------- Footer ---------- */
 .site-footer{background:var(--footer-bg);color:var(--footer-text);margin-top:56px;padding:52px 0 24px;border-top:1px solid var(--footer-border)}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}

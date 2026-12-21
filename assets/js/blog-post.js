@@ -149,6 +149,8 @@
   }
 
   function init() {
+    // Built pages already hold the full, current article.
+    if (document.getElementById("post-body").hasAttribute("data-prerendered")) return;
     var slug = getSlug();
     if (!slug) { renderNotFound(); return; }
 

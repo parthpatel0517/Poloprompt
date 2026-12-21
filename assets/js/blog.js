@@ -6,7 +6,9 @@
 (function () {
   "use strict";
 
-  var API_BASE = "https://poloprompt-server.onrender.com";
+  /* Content ships with the site. The database copy lagged behind it and replaced
+     newer pages with older ones, so it is no longer read here. */
+  var API_BASE = "";
   var PAGE_SIZE = 6;
 
   var state = { page: 1 };
@@ -14,7 +16,9 @@
   var grid, resultsCount, emptyState, pagination;
 
   function loadPosts() {
-    if (!API_BASE) return Promise.resolve(BLOG_POSTS);
+    if (!API_BASE) return Promise.resolve(BLOG_POSTS.slice().sort(function (a, b) {
+      return String(b.published_at).localeCompare(String(a.published_at));
+    }));
     return fetch(API_BASE + "/api/blog-posts")
       .then(function (res) {
         if (!res.ok) throw new Error("Request failed");

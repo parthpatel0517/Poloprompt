@@ -37,7 +37,7 @@
 <script>try{if(localStorage.getItem("pp-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1719849376462270" crossorigin="anonymous"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"How to Write AI Prompts for Customer Support That Don't Sound Like a Bot","description":"Why most AI-drafted support replies sound scripted, and the specific prompt structure that gets you responses customers can't tell were AI-assisted.","url":"https://poloprompt.com/blog/ai-prompts-for-customer-support","mainEntityOfPage":{"@type":"WebPage","@id":"https://poloprompt.com/blog/ai-prompts-for-customer-support"},"image":"https://poloprompt.com/assets/img/og-image.png","datePublished":"2026-09-12","dateModified":"2026-09-12","author":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"},"publisher":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"}}
+{"@context":"https://schema.org","@type":"Article","headline":"How to Write AI Prompts for Customer Support That Don't Sound Like a Bot","description":"Why most AI-drafted support replies sound scripted, and the specific prompt structure that gets you responses customers can't tell were AI-assisted.","url":"https://poloprompt.com/blog/ai-prompts-for-customer-support","mainEntityOfPage":{"@type":"WebPage","@id":"https://poloprompt.com/blog/ai-prompts-for-customer-support"},"image":"https://poloprompt.com/assets/img/og-image.png","datePublished":"2026-09-12","dateModified":"2026-12-21","author":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"},"publisher":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poloprompt.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://poloprompt.com/blog"},{"@type":"ListItem","position":3,"name":"How to Write AI Prompts for Customer Support That Don't Sound Like a Bot","item":"https://poloprompt.com/blog/ai-prompts-for-customer-support"}]}
@@ -82,7 +82,7 @@
 
 <main>
   <section>
-    <div class="container prose" id="post-body" data-prerendered="1"><h1>How to Write AI Prompts for Customer Support That Don't Sound Like a Bot</h1><p>You can usually spot an AI-drafted support reply within the first sentence. It opens with "I understand your frustration," apologizes twice, promises the team "takes this very seriously," and closes with "please don't hesitate to reach out." None of it is wrong exactly — it's just hollow, and customers who are already annoyed can tell the difference between a reply written for them and a reply written for a category of complaint that includes them.</p>
+    <div class="container prose" id="post-body" data-prerendered="1"><h1>How to Write AI Prompts for Customer Support That Don't Sound Like a Bot</h1><p class="post-byline">Published September 12, 2026 · Updated December 21, 2026</p><p>You can usually spot an AI-drafted support reply within the first sentence. It opens with "I understand your frustration," apologizes twice, promises the team "takes this very seriously," and closes with "please don't hesitate to reach out." None of it is wrong exactly — it's just hollow, and customers who are already annoyed can tell the difference between a reply written for them and a reply written for a category of complaint that includes them.</p>
 
       <p>The good news is the fix is almost entirely about what you tell the model to avoid and what specific detail you force it to use, not about finding a cleverer support persona.</p>
 
@@ -115,7 +115,39 @@
       <p><strong>Strengthened prompt:</strong> "Here is exactly what the customer wrote: 'My order was supposed to arrive last Tuesday for my daughter's birthday and it still hasn't shown up, no one has updated me.' Write a response that names the specific miss (a birthday deadline, not just 'lateness'), does not use the phrases 'I understand your frustration' or 'we take this very seriously,' commits to one concrete next step with a date (a refund or expedited reshipment, your choice, stated clearly), and stays under 90 words."</p>
       <p>The second version can only produce a reply that actually engages with what this particular customer said — which is the entire difference between a response that de-escalates and one that reads as a form letter with their name pasted in.</p>
 
-      <p>If you want a starting structure instead of building this from scratch each time, the <a href="/library">Prompt Library</a> has ready-made de-escalation, refund, and cancellation-save prompts in the Customer Support category that already bake in these constraints.</p></div>
+      <h2>What happened when we ran both prompts</h2><p>We ran each prompt once in Claude Sonnet 5.5 on 21 December 2026, in a fresh session that was told only "You are a helpful assistant" and the date. The replies below are unedited. One run is a small test, so expect yours to differ.</p><details class="prompt-example"><summary>Reply to the weak prompt</summary><pre class="output-block">**Subject: We're Sorry About Your Late Order**
+
+Dear [Customer Name],
+
+I'm writing to sincerely apologize for the delay with your recent order (#[Order Number]). You expected it by [Expected Date], and we didn't deliver on that promise. That's not the experience we want you to have, and I'm sorry for the inconvenience and frustration it caused.
+
+[Brief reason for the delay, e.g., "An unexpected backlog at our fulfillment center slowed down shipping."] We take responsibility for this and are working to prevent it from happening again.
+
+Here's what we're doing to make it right:
+
+- **Your order's status:** It is now scheduled to arrive on [New Delivery Date]. You can track it here: [Tracking Link].
+- **A token of our apology:** We've applied [discount/refund/free shipping/credit] to your account, [or: you can use code SORRY10 for 10% off your next purchase].
+
+If the delay has caused any problems, or if you'd prefer to cancel your order for a full refund, just reply to this email or call us at [Phone Number]. We're happy to help in whatever way works best for you.
+
+Thank you for your patience and for choosing [Company Name]. We truly value your business and will work to earn back your trust.
+
+Sincerely,
+[Your Name]
+[Your Title]
+[Company Name]
+[Contact Information]
+
+---
+
+If you'd like, I can tailor this to a specific tone (more formal, more casual), a particular industry, or include details like the actual reason for the delay and the compensation you're offering.</pre></details><details class="prompt-example"><summary>Reply to the strengthened prompt</summary><pre class="output-block">Hi,
+
+We missed your daughter's birthday. Your order was due last Tuesday, and you should have heard from us long before now. That's on us.
+
+I'm issuing a full refund today, and it will be processed by Tuesday, December 22. You'll get a confirmation email once it's done. If the package arrives before then, you're welcome to keep it at no charge.
+
+I'm sorry the day was missed.</pre></details><ul><li><strong>The weak prompt returned a form letter.</strong> It has blanks for the name, order number, dates and reason, and it closes with "We truly value your business".</li><li><strong>The strengthened prompt opened with "We missed your daughter's birthday."</strong> The whole reply is 68 words and commits to a refund by a named date.</li><li><strong>It also gave something away.</strong> "You're welcome to keep it at no charge" was the model's idea, not ours. Add "offer only what I list here" to any support prompt, and have a person read replies that involve money.</li></ul>
+<p>If you want a starting structure instead of building this from scratch each time, the <a href="/library">Prompt Library</a> has ready-made de-escalation, refund, and cancellation-save prompts in the Customer Support category that already bake in these constraints.</p></div>
   </section>
 
   <section id="related-prompts-section">
@@ -191,6 +223,6 @@
 <script src="../assets/js/newsletter.js?v=20261126"></script>
 <script src="../assets/js/blog-data.js?v=20261126"></script>
 <script src="../assets/js/prompt-library-data.js?v=20261126"></script>
-<script src="../assets/js/blog-post.js?v=20261126"></script>
+<script src="../assets/js/blog-post.js?v=20261221"></script>
 </body>
 </html>

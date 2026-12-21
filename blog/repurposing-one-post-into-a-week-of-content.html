@@ -37,7 +37,7 @@
 <script>try{if(localStorage.getItem("pp-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1719849376462270" crossorigin="anonymous"></script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"How to Turn One Blog Post Into a Week of Social Content With AI","description":"A repeatable system for turning one long-form post into a week of platform-specific social content, without it reading like a copy-paste job.","url":"https://poloprompt.com/blog/repurposing-one-post-into-a-week-of-content","mainEntityOfPage":{"@type":"WebPage","@id":"https://poloprompt.com/blog/repurposing-one-post-into-a-week-of-content"},"image":"https://poloprompt.com/assets/img/og-image.png","datePublished":"2026-09-12","dateModified":"2026-09-12","author":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"},"publisher":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"}}
+{"@context":"https://schema.org","@type":"Article","headline":"How to Turn One Blog Post Into a Week of Social Content With AI","description":"A repeatable system for turning one long-form post into a week of platform-specific social content, without it reading like a copy-paste job.","url":"https://poloprompt.com/blog/repurposing-one-post-into-a-week-of-content","mainEntityOfPage":{"@type":"WebPage","@id":"https://poloprompt.com/blog/repurposing-one-post-into-a-week-of-content"},"image":"https://poloprompt.com/assets/img/og-image.png","datePublished":"2026-09-12","dateModified":"2026-12-21","author":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"},"publisher":{"@type":"Organization","name":"PoloPrompt","url":"https://poloprompt.com/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://poloprompt.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://poloprompt.com/blog"},{"@type":"ListItem","position":3,"name":"How to Turn One Blog Post Into a Week of Social Content With AI","item":"https://poloprompt.com/blog/repurposing-one-post-into-a-week-of-content"}]}
@@ -82,10 +82,10 @@
 
 <main>
   <section>
-    <div class="container prose" id="post-body" data-prerendered="1"><h1>How to Turn One Blog Post Into a Week of Social Content With AI</h1><p>Most small teams write one solid piece of long-form content a month and then let it sit there doing nothing after publish day. Meanwhile the same team is scrambling every Monday to figure out what to post on Instagram, LinkedIn, and X. The fix isn't writing more content — it's squeezing more out of the content you already wrote, and AI is genuinely good at this specific job if you give it the right instructions.</p>
+    <div class="container prose" id="post-body" data-prerendered="1"><h1>How to Turn One Blog Post Into a Week of Social Content With AI</h1><p class="post-byline">Published September 12, 2026 · Updated December 21, 2026</p><p>Most small teams write one solid piece of long-form content a month and then let it sit there doing nothing after publish day. Meanwhile the same team is scrambling every Monday to figure out what to post on Instagram, LinkedIn, and X. The fix isn't writing more content — it's squeezing more out of the content you already wrote, and AI is genuinely good at this specific job if you give it the right instructions.</p>
 
       <h2>Why "summarize this for social media" doesn't work</h2>
-      <p>A single vague prompt like "turn this blog post into social posts" produces one generic caption that tries to represent the whole article at once — usually a flat summary that reads like a table of contents, not something anyone would stop scrolling for. The problem is that one blog post actually contains several different, extractable ideas, and a single summary prompt collapses them all into mush instead of pulling them apart.</p>
+      <p>A vague prompt like "turn this blog post into social posts" leaves the model to decide what matters. You may get several posts back, but they tend to repeat the same summary of the whole article. One blog post usually contains several separate ideas, and each works better as its own post.</p>
 
       <h2>Step 1: Extract standalone ideas, not one summary</h2>
       <p>Before writing any posts, ask the model to identify 5-6 individual, standalone claims or insights buried in the article — the kind of thing that could work as its own post with zero other context. This is different from summarizing; you're mining the piece for parts, not compressing the whole. A 1,500-word article on pricing strategy might yield: one counterintuitive claim, one specific number or stat, one common mistake, one before/after example, and one actionable tip. Each of those is a post on its own.</p>
@@ -102,7 +102,182 @@
       <h2>A repeatable sequence</h2>
       <p>In practice, the whole pipeline is four separate prompts run back to back: (1) extract 5-6 standalone ideas from the article, (2) for each idea, write a platform-specific hook and short caption, (3) write one longer-form LinkedIn or X-thread version expanding the strongest idea, and (4) suggest a week-long posting order. Running these as separate steps, instead of one giant "repurpose this" prompt, is what keeps each output sharp instead of diluted.</p>
 
-      <p>If you'd rather not rebuild this sequence from scratch, the <a href="/tools/social-caption-generator">Social Caption &amp; Hook Generator</a> handles the platform-specific formatting for each post, and the <a href="/library">Prompt Library</a> has a ready-made newsletter-repurposing prompt and a content-repurposing automation blueprint if you want to pipeline this step entirely.</p></div>
+      <h2>What happened when we tested this</h2><p>We ran each prompt once in Claude Sonnet 5.5 on 21 December 2026, in a fresh session that was told only "You are a helpful assistant" and the date. The replies below are unedited. One run is a small test, so expect yours to differ.</p><p>We used our own article on <a href="/blog/ai-prompts-for-customer-support">AI prompts for customer support</a>. The first prompt was just "Turn this blog post into social posts." The second asked for five standalone ideas, then a LinkedIn post, an X post and an Instagram caption for three of them, each with its own hook and length limit.</p><details class="prompt-example"><summary>Reply to the one-line prompt</summary><pre class="output-block"># Social posts
+
+## X/Twitter thread
+
+**1/** You can spot an AI-drafted support reply in the first sentence.
+
+"I understand your frustration." Two apologies. "We take this very seriously." "Please don't hesitate to reach out."
+
+None of it is wrong. It's just hollow, and customers can tell. 🧵
+
+**2/** Why it happens: ask a model to "write an apology to an unhappy customer" and it reaches for the average of every customer service email ever written.
+
+That average is corporate boilerplate. It reads like "Dear Valued Customer," even with a real name swapped in.
+
+**3/** Fix 1: Paste the customer's actual message into the prompt.
+
+Not "write a response to an angry customer about a late order." Instead: "Here's exactly what they wrote: [MESSAGE]. Respond to what they specifically said."
+
+Real details in, personal reply out.
+
+**4/** Fix 2: Ban the tell-tale phrases.
+
+"I understand your frustration"
+"We take this very seriously"
+"Your satisfaction is our top priority"
+"We value your feedback"
+"Please don't hesitate to reach out"
+
+A ban list does more than "be more empathetic" ever will.
+
+**5/** Fix 3: Require one concrete next step.
+
+Not "we'll look into this." A refund by a date. An escalation to a named team. A replacement shipped within a set window.
+
+A customer would rather know what happens next than read another paragraph of empathy.
+
+**6/** Fix 4: Match length to severity.
+
+A one-line billing question doesn't need five paragraphs. A serious complaint shouldn't get a two-sentence brush-off. Tell the model how long the reply should be.
+
+**7/** Before: "Write an apology to a customer whose order was late."
+
+After: paste the real message about the missed birthday, ban the stock phrases, require a refund or reshipment with a date, cap at 90 words.
+
+The second prompt can only produce a reply that engages with that customer.
+
+---
+
+## LinkedIn post
+
+**Your AI support replies sound scripted. The fix isn't a better persona.**
+
+"I understand your frustration." Two apologies. "We take this very seriously." "Please don't hesitate to reach out."
+
+Nothing in that reply is wrong, but customers who are already annoyed can tell it was written for a category of complaint, not for them.
+
+Models default to this because, with no specific detail to anchor to, they reach for the most common support language online, which is mostly boilerplate.
+
+Four changes that fix it:
+
+**1. Feed it the real complaint.** Paste the customer's actual message instead of describing the situation abstractly.
+
+**2. Ban the crutch phrases.** A "do not use these phrases" list does more than "be more empathetic."
+
+**3. Require one concrete next step.** A refund by a date, an escalation to a named team, a replacement within a set window.
+
+**4. Match length to severity.** Don't let the model use the same length for a billing question and a serious complaint.
+
+The difference in practice: "Write an apology for a late order" gives you filler. Pasting the message about a missed birthday, banning the stock phrases, requiring a dated resolution, and capping at 90 words gives you a reply that could only have been written for that customer.
+
+A reply that says exactly what happens next reads as competent, whatever the opening line is.
+
+---
+
+## Short standalone posts
+
+**Tip post:**
+Fastest way to make AI support replies sound human: paste the customer's actual message into the prompt and tell the model to respond to what they specifically said. Describing the situation gets you filler.
+
+**Ban list post:**
+Add this to your support prompt: "Do not use: 'I understand your frustration,' 'we take this very seriously,' 'your satisfaction is our top priority,' 'we value your feedback,' 'please don't hesitate to reach out.'" Your replies will improve immediately.
+
+**Hot take:**
+Customers don't want more empathy in a support reply. They want to know what happens next, and by when.
+
+**Before/after:**
+❌ "Write an apology to a customer whose order was late."
+✅ "Here's what the customer wrote: [message]. Name the specific miss, skip the stock phrases, commit to one next step with a date, under 90 words."
+
+Same model, very different reply.
+
+---
+
+I can adjust the tone (more casual, more punchy), tailor for Instagram or Threads, or add a call-to-action pointing to the Prompt Library's Customer Support category if you'd like.</pre></details><details class="prompt-example"><summary>Reply to the ideas-first prompt</summary><pre class="output-block">## 5 standalone ideas
+
+1. AI-drafted support replies sound scripted because, with no specific detail about the complaint, a model falls back on the generic customer service boilerplate that dominates its training data.
+2. Pasting the customer's actual message into the prompt, instead of describing the complaint as a category, makes the reply reference real details and feel personally read.
+3. Banning overused phrases like "I understand your frustration" makes a reply sound more human than telling the model to "be more empathetic."
+4. A support reply that commits to one concrete next step, with an owner or timeframe, reads as competent regardless of how warm its opening line is.
+5. Reply length should match the severity of the issue: a one-line billing question doesn't need five paragraphs, and a serious complaint shouldn't get a two-sentence brush-off.
+
+---
+
+## Idea 1: Why AI replies sound scripted
+
+**LinkedIn**
+Swap in a real name and a form letter is still a form letter.
+
+Ask a model to "write an apology to an unhappy customer" and it reaches for the average of every customer service email it has seen. That average is mostly corporate boilerplate, because that's what's abundant online.
+
+With no specific detail about the complaint to anchor to, it fills the gap with the safest, most generic phrases available.
+
+Customers who are already annoyed can tell the difference between a reply written for them and one written for a category of complaint that includes them.
+
+**X**
+Real name, same form letter. With no detail about the complaint to anchor to, AI grabs the safest generic phrases, and boilerplate is what's abundant online. Annoyed customers notice.
+
+**Instagram**
+Why does every AI apology sound the same? 🤖
+
+Because boilerplate is what's abundant online. With no specific detail about the complaint, the model reaches for the safest, most generic phrases it knows.
+
+The result reads like "Dear Valued Customer," even with a real name swapped in.
+
+Customers who are already annoyed can tell.
+
+---
+
+## Idea 2: Paste the real complaint
+
+**LinkedIn**
+"Write a response to an angry customer about a late order" is a prompt for filler.
+
+Describing the situation abstractly gives the model nothing to hold onto. Pasting in exactly what the customer wrote changes that. The model has to engage with the actual product, the actual delay, and the specific tone they used.
+
+That is what makes a reply feel personally read rather than templated.
+
+The biggest improvement to AI support replies isn't a cleverer persona. It's giving the model the real message.
+
+**X**
+Describe the complaint and you get filler. Paste what the customer actually wrote and the reply has to reference the real product, the real delay, and the tone they used.
+
+**Instagram**
+Stop describing. Start pasting. 📋
+
+"Angry customer, late order" gets you generic filler.
+
+Paste the customer's exact message and the model has to respond to the real product, the real delay, and the tone they used.
+
+That's the difference between a reply that feels personally read and one that feels templated.
+
+---
+
+## Idea 3: Ban the crutch phrases
+
+**LinkedIn**
+Telling AI to "be more empathetic" is the weaker move.
+
+A handful of support phrases are so overused that customers register them as a tell, not a courtesy: "I understand your frustration." "We take this very seriously." "Please don't hesitate to reach out."
+
+Explicitly banning them in the prompt does more to make a reply sound human than any instruction to be empathetic. It removes the crutch lines and forces a more specific, situational response in their place.
+
+Tell the model what to avoid.
+
+**X**
+"Be more empathetic" is the weaker prompt. Ban the crutch lines ("I understand your frustration," "we take this very seriously") and the model has to write something specific to the situation.
+
+**Instagram**
+"I understand your frustration" is a tell, not a courtesy. 🚫
+
+Customers register these overused phrases as scripted.
+
+Banning them in your prompt works better than asking the model to "be more empathetic." It removes the crutch lines and forces a more specific, situational reply.
+
+Tell your AI what not to say.</pre></details><ul><li><strong>The one-line prompt did better than we expected.</strong> An earlier version of this article said it would give you one generic caption. It gave us a seven-part X thread, a LinkedIn post and four short posts, so we have corrected that section.</li><li><strong>Its weak point was repetition.</strong> The thread and the LinkedIn post both walk through the same four fixes in the same order.</li><li><strong>The ideas-first prompt gave us nine separate posts.</strong> Every one met its limit: LinkedIn posts were 84-97 words and X posts were under 200 characters.</li><li><strong>Neither is ready to schedule.</strong> In the second set, the three versions of each idea share whole phrases. Post them on different days, or rewrite the overlap.</li></ul>
+<p>If you'd rather not rebuild this sequence from scratch, the <a href="/tools/social-caption-generator">Social Caption &amp; Hook Generator</a> handles the platform-specific formatting for each post, and the <a href="/library">Prompt Library</a> has a ready-made newsletter-repurposing prompt and a content-repurposing automation blueprint if you want to pipeline this step entirely.</p></div>
   </section>
 
   <section id="related-prompts-section">
@@ -178,6 +353,6 @@
 <script src="../assets/js/newsletter.js?v=20261126"></script>
 <script src="../assets/js/blog-data.js?v=20261126"></script>
 <script src="../assets/js/prompt-library-data.js?v=20261126"></script>
-<script src="../assets/js/blog-post.js?v=20261126"></script>
+<script src="../assets/js/blog-post.js?v=20261221"></script>
 </body>
 </html>
