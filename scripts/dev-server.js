@@ -1,5 +1,5 @@
 /* Local static server that mimics the clean-URL rules in .htaccess
-   (/library -> library.html, /blog/<slug> -> blog/post.html, *.html -> 301 to
+   (/library -> library.html, unknown pages -> 404, *.html -> 301 to
    the extension-less URL), so links behave the same as on production.
 
      npm run dev                                   # front-end against the live API
@@ -25,7 +25,6 @@ const TYPES = {
 };
 
 const isFile = (p) => { try { return fs.statSync(p).isFile(); } catch { return false; } };
-const isDir = (p) => { try { return fs.statSync(p).isDirectory(); } catch { return false; } };
 
 function send(res, status, file) {
   const ext = path.extname(file);
@@ -49,9 +48,9 @@ http.createServer((req, res) => {
   const abs = path.join(ROOT, p);
   if (abs !== ROOT && !abs.startsWith(ROOT + path.sep)) { res.writeHead(403); return res.end(); }
   if (p === "/") return send(res, 200, path.join(ROOT, "index.html"));
+  if (p === "/blog/post") return send(res, 404, path.join(ROOT, "404.html"));
   if (isFile(abs)) return send(res, 200, abs);
   if (isFile(abs + ".html")) return send(res, 200, abs + ".html");
-  if (/^\/blog\/[^/]+$/.test(p) && !isDir(abs)) return send(res, 200, path.join(ROOT, "blog/post.html"));
   send(res, 404, path.join(ROOT, "404.html"));
 }).listen(PORT, () => {
   console.log(`PoloPrompt site: http://localhost:${PORT}`);

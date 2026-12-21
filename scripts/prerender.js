@@ -61,6 +61,23 @@ function fillContainer(html, id, inner) {
 
 /* ---------- card markup (mirrors the front-end JS renderers) ---------- */
 
+let PROMPT_EXAMPLES = {};
+
+/* Mirrors exampleHtml() in assets/js/library.js. */
+function exampleHtml(id) {
+  const ex = PROMPT_EXAMPLES[id];
+  if (!ex) return "";
+  return (
+    '<details class="prompt-example"><summary>See our test run</summary>' +
+      '<p class="muted">One unedited reply from ' + escapeHtml(ex.model) + ", " + escapeHtml(ex.tested) +
+        ". The sample business is made up.</p>" +
+      "<h4>What we noticed</h4><ul>" + ex.notes.map((n) => "<li>" + escapeHtml(n) + "</li>").join("") + "</ul>" +
+      '<h4>Details we filled in</h4><pre class="output-block">' + escapeHtml(ex.input) + "</pre>" +
+      '<h4>Reply</h4><pre class="output-block">' + escapeHtml(ex.output) + "</pre>" +
+    "</details>"
+  );
+}
+
 function promptCardHtml(item) {
   const tagsHtml = (item.tags || [])
     .map((t) => '<span class="badge">' + escapeHtml(t) + "</span>")
@@ -83,6 +100,7 @@ function promptCardHtml(item) {
         '<pre class="output-block" id="prompt-text-' + escapeHtml(item.id) + '">' +
           escapeHtml(item.prompt) + "</pre>" +
       "</div>" +
+      exampleHtml(item.id) +
     "</div>"
   );
 }
@@ -247,6 +265,36 @@ function prerenderGrid(relPath, containerId, cardsHtml) {
   writeIfChanged(filePath, filled, relPath + " (#" + containerId + ")");
 }
 
+/* scripts/author.json holds the real person behind the site. While "name" is
+   empty no byline is shown; fill it in and re-run to add it everywhere. */
+const AUTHOR = JSON.parse(fs.readFileSync(path.join(__dirname, "author.json"), "utf8"));
+
+function authorSchema() {
+  if (!AUTHOR.name) return { "@type": "Organization", name: "PoloPrompt", url: SITE_URL + "/" };
+  const person = { "@type": "Person", name: AUTHOR.name, url: AUTHOR.url || SITE_URL + "/about" };
+  if (AUTHOR.bio) person.description = AUTHOR.bio;
+  return person;
+}
+
+function formatDate(iso) {
+  return new Date(iso + "T00:00:00Z").toLocaleDateString("en-US", {
+    year: "numeric", month: "long", day: "numeric", timeZone: "UTC"
+  });
+}
+
+function bylineHtml(post) {
+  const parts = [];
+  if (AUTHOR.name) parts.push('By <a href="/about" rel="author">' + escapeHtml(AUTHOR.name) + "</a>");
+  parts.push("Published " + formatDate(post.published_at));
+  if (post.updated_at && post.updated_at !== post.published_at) parts.push("Updated " + formatDate(post.updated_at));
+  return '<p class="post-byline">' + parts.join(" · ") + "</p>";
+}
+
+function authorBoxHtml() {
+  if (!AUTHOR.name || !AUTHOR.bio) return "";
+  return '<div class="author-box"><strong>' + escapeHtml(AUTHOR.name) + "</strong><p>" + escapeHtml(AUTHOR.bio) + "</p></div>";
+}
+
 function articleSchema(post) {
   const url = SITE_URL + "/blog/" + post.slug;
   return JSON.stringify({
@@ -258,8 +306,8 @@ function articleSchema(post) {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     image: OG_IMAGE,
     datePublished: post.published_at,
-    dateModified: post.published_at,
-    author: { "@type": "Organization", name: "PoloPrompt", url: SITE_URL + "/" },
+    dateModified: post.updated_at || post.published_at,
+    author: authorSchema(),
     publisher: { "@type": "Organization", name: "PoloPrompt", url: SITE_URL + "/" }
   });
 }
@@ -311,6 +359,8 @@ function prerenderBlogPosts(posts, library) {
       /<link rel="canonical" id="post-canonical"[^>]*>/,
       '<link rel="canonical" id="post-canonical" href="' + url + '">'
     );
+    // The bare template is noindex; real articles are not.
+    html = html.replace('content="noindex"', 'content="index, follow, max-image-preview:large"');
     html = fillSocialMeta(html, post, url);
     html = html.replace(
       /<span id="post-breadcrumb-title">[\s\S]*?<\/span>/,
@@ -325,7 +375,9 @@ function prerenderBlogPosts(posts, library) {
       /<div class="container prose" id="post-body">[\s\S]*?<\/div>\s*<\/section>/,
       '<div class="container prose" id="post-body" data-prerendered="1">' +
         "<h1>" + escapeHtml(post.title) + "</h1>" +
-        post.content_html +
+        bylineHtml(post) +
+        post.content_html.replace(/\r\n/g, "\n") +
+        authorBoxHtml() +
       "</div>\n  </section>"
     );
 
@@ -361,6 +413,10 @@ function main() {
     path.join(dataDir, "prompt-library-data.js"),
     ["PROMPT_LIBRARY"]
   );
+  PROMPT_EXAMPLES = loadGlobalsFromScript(
+    path.join(dataDir, "prompt-examples-data.js"),
+    ["PROMPT_EXAMPLES"]
+  ).PROMPT_EXAMPLES;
   const { BLOG_POSTS } = loadGlobalsFromScript(path.join(dataDir, "blog-data.js"), ["BLOG_POSTS"]);
   const { IMAGE_TRENDS } = loadGlobalsFromScript(
     path.join(dataDir, "image-trends-data.js"),
@@ -393,6 +449,11 @@ function main() {
   );
 
   prerenderBlogPosts(posts, PROMPT_LIBRARY);
+
+  const aboutPath = path.join(ROOT, "about.html");
+  const about = fillContainer(fs.readFileSync(aboutPath, "utf8"), "about-author", authorBoxHtml());
+  if (about === null) throw new Error("about.html is missing #about-author");
+  writeIfChanged(aboutPath, about, "about.html (#about-author)");
 
   console.log("Pre-render complete.");
 }

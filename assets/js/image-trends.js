@@ -9,7 +9,9 @@
 (function () {
   "use strict";
 
-  var API_BASE = "https://poloprompt-server.onrender.com";
+  /* Content ships with the site. The database copy lagged behind it and replaced
+     newer pages with older ones, so it is no longer read here. */
+  var API_BASE = "";
   var MAX_TAGS_SHOWN = 8;
 
   var state = { query: "", tag: "All" };

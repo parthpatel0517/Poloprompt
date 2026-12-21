@@ -27,6 +27,10 @@ RewriteCond %{REQUEST_URI} ^/(.+)/$
 RewriteCond %{DOCUMENT_ROOT}/%1.html -f
 RewriteRule ^ /%1 [R=301,L]
 
+# 2c) Every published post is a built file in blog/ (npm run prerender), so an
+#    unknown /blog/<slug> is a real 404. The bare template is not a page.
+RewriteRule ^blog/post$ - [R=404,L]
+
 # 3) Internally serve the matching .html file for a clean URL, without
 #    changing what's shown in the address bar. Deliberately NOT excluding
 #    real directories here — /blog is both a page (blog.html) and a folder
@@ -34,13 +38,6 @@ RewriteRule ^ /%1 [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME}\.html -f
 RewriteRule ^(.*)$ $1.html [L]
-
-# 4) Blog posts are dynamic (fetched from the database by slug, not static
-#    files) — any /blog/<slug> that isn't a real file/directory routes to the
-#    shared post template, which renders the right content client-side.
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^blog/[^/]+$ blog/post.html [L]
 
 # Directory browsing off as defense-in-depth (Hostinger already blocks it by
 # default, but this makes it explicit regardless of host).

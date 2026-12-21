@@ -6,7 +6,9 @@
 (function () {
   "use strict";
 
-  var API_BASE = "https://poloprompt-server.onrender.com";
+  /* Content ships with the site. The database copy lagged behind it and replaced
+     newer pages with older ones, so it is no longer read here. */
+  var API_BASE = "";
   var PAGE_SIZE = 12;
 
   var state = { query: "", category: "All", page: 1 };
@@ -26,7 +28,9 @@
   }
 
   function loadBlogPosts() {
-    if (!API_BASE) return Promise.resolve(typeof BLOG_POSTS !== "undefined" ? BLOG_POSTS : []);
+    if (!API_BASE) return Promise.resolve((typeof BLOG_POSTS !== "undefined" ? BLOG_POSTS : []).slice().sort(function (a, b) {
+      return String(b.published_at).localeCompare(String(a.published_at));
+    }));
     return fetch(API_BASE + "/api/blog-posts")
       .then(function (res) {
         if (!res.ok) throw new Error("Request failed");
@@ -93,6 +97,20 @@
     return div.innerHTML;
   }
 
+  /* Mirrors exampleHtml() in scripts/prerender.js. */
+  function exampleHtml(id) {
+    var ex = (typeof PROMPT_EXAMPLES !== "undefined" ? PROMPT_EXAMPLES : {})[id];
+    if (!ex) return "";
+    return (
+      "<details class=\"prompt-example\"><summary>See our test run</summary>" +
+        "<p class=\"muted\">One unedited reply from " + escapeHtml(ex.model) + ", " + escapeHtml(ex.tested) + ". The sample business is made up.</p>" +
+        "<h4>What we noticed</h4><ul>" + ex.notes.map(function (n) { return "<li>" + escapeHtml(n) + "</li>"; }).join("") + "</ul>" +
+        "<h4>Details we filled in</h4><pre class=\"output-block\">" + escapeHtml(ex.input) + "</pre>" +
+        "<h4>Reply</h4><pre class=\"output-block\">" + escapeHtml(ex.output) + "</pre>" +
+      "</details>"
+    );
+  }
+
   function cardHtml(item) {
     var tagsHtml = item.tags.map(function (t) { return "<span class=\"badge\">" + escapeHtml(t) + "</span>"; }).join(" ");
     return (
@@ -110,6 +128,7 @@
           "</div>" +
           "<pre class=\"output-block\" id=\"prompt-text-" + item.id + "\">" + escapeHtml(item.prompt) + "</pre>" +
         "</div>" +
+        exampleHtml(item.id) +
       "</div>"
     );
   }

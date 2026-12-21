@@ -8,7 +8,7 @@ var PROMPT_LIBRARY = [
     title: "Facebook Ad Copy for a Product Launch",
     description: "Three ad variations for launching a new product on Meta, each with a different hook angle.",
     tags: ["facebook", "meta ads", "launch", "copywriting", "instagram ads"],
-    prompt: "You are a senior direct-response copywriter. Write 3 distinct Facebook/Instagram feed ad variations announcing the launch of [PRODUCT NAME], a [ONE-SENTENCE PRODUCT DESCRIPTION] for [TARGET AUDIENCE]. Each variation must use a different hook angle: (1) a bold claim, (2) a relatable pain point, (3) a curiosity gap. For each variation, provide a primary text (max 125 words), a headline (under 40 characters), and a description line (under 30 characters). Avoid generic phrases like 'game-changer' or 'unlock.' End each with a specific call-to-action, not a vague 'Learn more.'"
+    prompt: "You are a senior direct-response copywriter. Write 3 distinct Facebook/Instagram feed ad variations announcing the launch of [PRODUCT NAME], a [ONE-SENTENCE PRODUCT DESCRIPTION] for [TARGET AUDIENCE]. Each variation must use a different hook angle: (1) a bold claim, (2) a relatable pain point, (3) a curiosity gap. For each variation, provide a primary text (max 125 words), a headline (under 40 characters), and a description line (under 30 characters). Avoid generic phrases like 'game-changer' or 'unlock.' End each with a specific call-to-action, not a vague 'Learn more.' Use only the product facts above: do not invent how it was made, health benefits or customer reactions. Give one final version of each ad, with no drafts."
   },
   {
     id: "mkt-google-search-ads",
@@ -32,7 +32,7 @@ var PROMPT_LIBRARY = [
     title: "Cold B2B Outreach Email",
     description: "A B2B cold outreach email under 100 words with one specific value proposition and a low-pressure ask, written to get replies instead of deletes.",
     tags: ["cold email", "b2b", "sales", "outreach email", "lead generation"],
-    prompt: "You are an SDR who writes cold emails with above-average reply rates. Write a cold outreach email introducing [YOUR PRODUCT/SERVICE] to [TARGET ROLE, e.g. 'VP of Operations'] at companies dealing with [SPECIFIC PROBLEM]. Requirements: under 100 words, one clear and specific value proposition (not a feature list), no attachments/links mentioned, ends with a low-friction question (not 'let's hop on a call'). Do not use the words 'synergy,' 'revolutionize,' or 'excited to announce.'"
+    prompt: "You are an SDR who writes cold emails with above-average reply rates. Write a cold outreach email introducing [YOUR PRODUCT/SERVICE] to [TARGET ROLE, e.g. 'VP of Operations'] at companies dealing with [SPECIFIC PROBLEM]. Requirements: under 100 words, one clear and specific value proposition (not a feature list), no attachments/links mentioned, ends with a low-friction question (not 'let's hop on a call'). Do not use the words 'synergy,' 'revolutionize,' or 'excited to announce.' Do not claim results or customer numbers I haven't given you."
   },
   {
     id: "mkt-retargeting-ad-copy",
@@ -41,14 +41,6 @@ var PROMPT_LIBRARY = [
     description: "Ad copy aimed at warm visitors who viewed a page but left without buying or signing up.",
     tags: ["retargeting", "meta ads", "conversion", "remarketing", "facebook ads"],
     prompt: "You are a direct-response copywriter specializing in retargeting campaigns. Write 2 retargeting ad variations for [PRODUCT/SERVICE] targeting people who viewed [SPECIFIC PAGE, e.g. 'the pricing page' or 'a product page'] but didn't convert. Variation 1 should address the most likely objection that stalled them ([OBJECTION, e.g. price, trust, timing]). Variation 2 should use a specific, time-bound incentive to prompt action now. Each needs a primary text (under 90 words) and a headline (under 40 characters). Do not open with 'Still thinking about...' or 'Don't miss out' — find a more specific angle referencing what they actually looked at."
-  },
-  {
-    id: "mkt-ugc-testimonial-script",
-    category: "Marketing & Ads",
-    title: "UGC-Style Testimonial Video Script",
-    description: "A natural-sounding script for a customer testimonial or UGC-style ad, avoiding scripted-sounding lines.",
-    tags: ["ugc", "testimonial", "video script", "ugc ads", "customer testimonial"],
-    prompt: "You are a UGC ad strategist. Write a 30-45 second testimonial-style video script for [PRODUCT/SERVICE], spoken from the perspective of a real customer who had [SPECIFIC PROBLEM] before finding it. Structure: an opening line that states the problem in a relatable, unscripted way (not 'I used to struggle with...'), a specific moment describing what changed, one concrete result or detail (a number, a timeframe, a comparison), and a natural closing line — not a hard sales pitch. Write it the way an actual person talks, including a small imperfection or aside, not polished marketing copy."
   },
 
   // ---------- E-commerce ----------
@@ -66,7 +58,7 @@ var PROMPT_LIBRARY = [
     title: "Abandoned Cart Recovery Email Sequence",
     description: "A timed 3-email abandoned cart sequence: a friendly reminder, an objection-handling follow-up with social proof, and a final email to win back the sale.",
     tags: ["email", "cart recovery", "retention", "abandoned cart", "shopify email"],
-    prompt: "You are an e-commerce lifecycle marketer. Write a 3-email abandoned cart recovery sequence for [STORE NAME], selling [PRODUCT CATEGORY]. Email 1 (sent 1 hour after abandonment): a friendly reminder, no discount. Email 2 (sent 24 hours later): address a likely objection (shipping cost, sizing, etc.) and include social proof. Email 3 (sent 48 hours later): a time-limited discount code as a last nudge. Each email needs a subject line, preview text, and body under 120 words. Keep the tone helpful, never guilt-tripping."
+    prompt: "You are an e-commerce lifecycle marketer. Write a 3-email abandoned cart recovery sequence for [STORE NAME], selling [PRODUCT CATEGORY]. Email 1 (sent 1 hour after abandonment): a friendly reminder, no discount. Email 2 (sent 24 hours later): address a likely objection (shipping cost, sizing, etc.) and quote one of these real reviews: [PASTE 1-3 REAL REVIEWS, or 'none' to skip]. Email 3 (sent 48 hours later): a time-limited discount code as a last nudge. Each email needs a subject line, preview text, and body under 120 words. Keep the tone helpful, never guilt-tripping."
   },
   {
     id: "ecom-shopify-brand-voice",
@@ -90,7 +82,7 @@ var PROMPT_LIBRARY = [
     title: "Etsy Listing Title, Tags & Description",
     description: "An Etsy-ready listing formatted for Etsy's search algorithm and handmade/vintage buyer expectations.",
     tags: ["etsy", "listing", "handmade", "etsy seo", "etsy tags"],
-    prompt: "You are an Etsy SEO specialist. For the item [PRODUCT NAME + MATERIALS/STYLE + WHO IT'S FOR], write: a keyword-front-loaded title (under 140 characters, most important keyword first), exactly 13 tags (multi-word phrases, no single generic words, no repeats of title words), and a description that opens with a 2-sentence hook, followed by materials/dimensions/care instructions, and a closing line about processing/shipping. Keep the tone warm and personal, matching how independent sellers actually write — not corporate retail copy."
+    prompt: "You are an Etsy SEO specialist. For the item [PRODUCT NAME + MATERIALS/STYLE + WHO IT'S FOR], write: a keyword-front-loaded title (under 140 characters, most important keyword first), exactly 13 tags (multi-word phrases of 20 characters or fewer, covering different searches rather than rewording the title), and a description that opens with a 2-sentence hook, followed by materials/dimensions/care instructions, and a closing line about processing/shipping. Keep the tone warm and personal, matching how independent sellers actually write — not corporate retail copy. Use only the details I gave you; where a dimension, firing or care detail is missing, write [ADD] instead of guessing."
   },
   {
     id: "ecom-product-comparison-chart",
@@ -124,7 +116,7 @@ var PROMPT_LIBRARY = [
     title: "FAQ Section Written for Featured Snippets",
     description: "5 FAQ question/answer pairs structured to compete for Google's featured snippet position.",
     tags: ["faq", "featured snippet", "seo", "faq schema", "people also ask"],
-    prompt: "You are an SEO content writer specializing in featured snippets. For the topic '[TOPIC/KEYWORD]', write 5 FAQ question-and-answer pairs. Each question should match real search phrasing (start with 'What,' 'How,' 'Why,' or 'Can'). Each answer must lead with a direct, complete answer in the first sentence (40-60 words, snippet-length), then 1-2 sentences of supporting detail. Do not bury the answer after a preamble like 'Great question!' or 'This depends on several factors.'"
+    prompt: "You are an SEO content writer specializing in featured snippets. For the topic '[TOPIC/KEYWORD]', write 5 FAQ question-and-answer pairs. Each question should match real search phrasing (start with 'What,' 'How,' 'Why,' or 'Can'). Each answer must be 40-60 words in total: the first sentence answers the question completely on its own, then 1-2 sentences add supporting detail. Do not bury the answer after a preamble like 'Great question!' or 'This depends on several factors.'"
   },
   {
     id: "seo-newsletter-repurpose",
@@ -166,7 +158,7 @@ var PROMPT_LIBRARY = [
     title: "LinkedIn Thought Leadership Post",
     description: "A professional but conversational LinkedIn post sharing an opinion or lesson learned.",
     tags: ["linkedin", "thought leadership", "b2b", "linkedin post", "personal branding"],
-    prompt: "You are a LinkedIn ghostwriter for [YOUR ROLE/INDUSTRY, e.g. 'a marketing agency founder']. Write a LinkedIn post sharing a specific lesson learned from [BRIEF SITUATION/EXPERIENCE]. Structure: a one-line hook that states an opinion or surprising result, 3-4 short paragraphs or line-broken points expanding on it with a concrete example, and a closing line inviting discussion (a genuine question, not 'thoughts?'). Keep total length under 200 words. No hashtags inline — up to 3 at the very end only if relevant."
+    prompt: "You are a LinkedIn ghostwriter for [YOUR ROLE/INDUSTRY, e.g. 'a marketing agency founder']. Write a LinkedIn post sharing a specific lesson learned from [BRIEF SITUATION/EXPERIENCE]. Structure: a one-line hook that states an opinion or surprising result, 3-4 short paragraphs or line-broken points expanding on it, and a closing line inviting discussion (a genuine question, not 'thoughts?'). Use only the facts I gave you: if the post needs an example or number I haven't supplied, write [ADD EXAMPLE] rather than making one up. Keep total length under 200 words. No hashtags inline — up to 3 at the very end only if relevant."
   },
   {
     id: "social-instagram-carousel",
@@ -202,14 +194,6 @@ var PROMPT_LIBRARY = [
   },
 
   // ---------- Email Marketing ----------
-  {
-    id: "email-welcome-sequence",
-    category: "Email Marketing",
-    title: "3-Email Welcome Sequence for New Subscribers",
-    description: "A 3-email welcome sequence that delivers what new subscribers signed up for, gives real value next, and builds trust before making any sales pitch.",
-    tags: ["welcome sequence", "onboarding", "email", "welcome email", "new subscribers"],
-    prompt: "You are an email marketing strategist. Write a 3-email welcome sequence for new subscribers of [BRAND/PRODUCT], a [ONE-LINE DESCRIPTION]. Email 1 (immediate): deliver on whatever was promised to get the signup, and set expectations for what's next. Email 2 (day 2): share the single most useful piece of value you can give for free, no pitch. Email 3 (day 4): introduce the paid offer, framed around the problem established in the previous emails. Each email needs a subject line and body under 150 words."
-  },
   {
     id: "email-re-engagement",
     category: "Email Marketing",
@@ -460,7 +444,7 @@ var PROMPT_LIBRARY = [
     title: "Batch Meta Titles & Descriptions for a Page List",
     description: "An AI meta description generator prompt that produces unique, click-worthy tags for a whole list of pages at once.",
     tags: ["meta description", "meta title", "on-page seo", "title tags", "click-through rate"],
-    prompt: "You are an on-page SEO specialist. For each page in this list — [PAGE URL/TOPIC, TARGET KEYWORD pairs, one per line] — write a unique meta title (50-60 characters, keyword near the front) and meta description (140-155 characters, includes the keyword plus one specific benefit or detail). No two titles or descriptions may share the same opening words. Flag any page where the target keyword is too similar to another page's, which would cause keyword cannibalization."
+    prompt: "You are an on-page SEO specialist. For each page in this list — [PAGE URL/TOPIC, TARGET KEYWORD pairs, one per line] — write a unique meta title (50-60 characters, keyword near the front) and meta description (140-155 characters, includes the keyword plus one specific detail). Use only these facts about the pages: [FACTS, e.g. burn time, materials, number of products]; do not add specs or health claims of your own. No two titles or descriptions may share the same opening words. Flag any page where the target keyword is too similar to another page's, which would cause keyword cannibalization."
   },
   {
     id: "seo-keyword-clustering",
@@ -569,38 +553,6 @@ var PROMPT_LIBRARY = [
     description: "An AI image prompt for the viral 'tiny world' trend that rebuilds any photo as a physically convincing miniature diorama, using an everyday object like a coin or matchstick to sell the tiny scale.",
     tags: ["miniature diorama", "tiny world trend", "ai image trend", "midjourney prompt", "nano banana"],
     prompt: "A hyper-detailed, physically accurate miniature diorama of [SUBJECT OR SCENE, e.g. 'a tiny neighborhood ramen shop' or 'my living room reading corner'], built at roughly 1:64 scale inside [DISPLAY CONTAINER, e.g. 'an open glass jar', 'a wooden shadow box', 'a matchbox']. Render every material so it behaves correctly at this scale: fabric falls in fine, tight creases, tiny glass surfaces show realistic micro-refraction, wood and metal carry miniature-model-level grain and wear, and every shadow is proportionally small and soft. Place [SCALE-REFERENCE OBJECT, e.g. 'a single US penny', 'a wooden matchstick', 'a grain of rice', 'a fingertip'] directly beside the scene so the tiny scale is unmistakable at a glance. Populate it with [ONE OR TWO TINY FIGURES OR PROPS MID-ACTIVITY, e.g. 'a miniature chef stirring a thimble-sized pot of broth']. Shoot it like real macro photography: a single warm key light, shallow depth of field with a softly blurred tabletop background, and the crisp micro-detail of a [LENS TYPE, e.g. '100mm macro lens at f/2.8']. Palette: [COLOR PALETTE, e.g. 'warm amber with muted teal accents']. The final image must read as a physically real, tack-sharp miniature model photographed up close — not a toy render, not smooth CGI, and not a photo simply shrunk down. --ar 4:5 --v 6"
-  },
-  {
-    id: "trend-action-figure-blister-pack",
-    category: "AI Image & Art Trends",
-    title: "AI Prompt to Turn Yourself Into an Action Figure in Retail Packaging",
-    description: "Recreates the viral boxed action figure trend: your photo becomes a collectible toy sealed in a blister pack, with a custom name, tagline and accessories that match your job or hobbies.",
-    tags: ["action figure trend", "toy packaging", "ai image trend", "chatgpt image prompt", "personalized gift"],
-    prompt: "Using the attached photo as the reference for the face, hairstyle and build, create a photorealistic product shot of a collectible action figure of this person, sealed in retail blister packaging. The figure stands in the left two-thirds of a clear molded plastic bubble on a printed cardboard backing card. Card design: [COLOR SCHEME, e.g. 'bold navy and orange'] with the name '[FIGURE NAME, e.g. THE PRODUCT MANAGER]' in large toy-brand lettering across the top and the tagline '[SHORT TAGLINE, e.g. Ships features. Survives standups.]' underneath. In molded slots on the right, include exactly these accessories, each sized to the figure's scale: [3-4 ACCESSORIES TIED TO YOUR JOB OR HOBBIES, e.g. 'a laptop, an oversized coffee mug, running shoes']. The figure wears [OUTFIT, e.g. 'the same outfit as in the photo']. Keep the face clearly recognizable as the person in the photo but rendered as painted vinyl with a slight satin sheen and visible joints at the shoulders and knees. Lighting: bright, even studio light with a soft reflection across the plastic bubble. Background: plain light-grey seamless backdrop. Spell every word on the packaging exactly as written and add no other text. Aspect ratio 4:5."
-  },
-  {
-    id: "trend-claymation-character",
-    category: "AI Image & Art Trends",
-    title: "AI Prompt for a Claymation-Style Character From Your Photo",
-    description: "Turns a portrait into a stop-motion clay character with visible fingerprints, handmade textures and a miniature set, so it looks like a real animation still rather than smooth 3D.",
-    tags: ["claymation", "stop motion", "ai image trend", "3d character", "portrait prompt"],
-    prompt: "Transform the person in the attached photo into a handmade claymation character photographed on a miniature stop-motion set. Sculpt them from matte plasticine with visible fingerprints, subtle tool marks and slightly uneven seams where clay pieces join. Exaggerate proportions gently (slightly larger head and hands) while preserving their recognizable features: [KEY FEATURES TO KEEP, e.g. 'curly black hair, round glasses, freckles']. Outfit: [OUTFIT]. Pose: [POSE OR ACTION, e.g. 'waving while holding a tiny clay coffee cup']. Build the set from real craft materials at the same scale: [SETTING, e.g. 'a cozy kitchen with felt curtains and a cardboard window showing a painted sky']. Lighting: warm practical lamps plus a soft key light, like a real tabletop animation shoot, with tiny contact shadows under every object. Camera: 50mm equivalent at eye level with moderate depth of field so the set falls slightly soft. Avoid glossy CGI surfaces and perfectly smooth skin; it must look like physical clay photographed in a studio. Aspect ratio 3:2."
-  },
-  {
-    id: "trend-chibi-sticker-sheet",
-    category: "AI Image & Art Trends",
-    title: "AI Prompt for a Chibi Sticker Sheet of You or Your Pet",
-    description: "Generates a printable sheet of cute chibi-style stickers from one photo, with several expressions and poses and white die-cut borders, ready for messaging apps or print-on-demand.",
-    tags: ["chibi", "sticker sheet", "ai image trend", "kawaii", "print on demand"],
-    prompt: "Create a sticker sheet of [SUBJECT, e.g. 'the person' or 'the dog'] from the attached photo, drawn in a cute chibi style: an oversized head about one-third of total height, a small rounded body, large expressive eyes, and simplified but recognizable features: [DISTINCTIVE FEATURES TO KEEP, e.g. 'red hoodie, short ponytail, gap-toothed smile']. Draw [NUMBER, e.g. 6] separate stickers in a neat grid with even spacing, each showing a different expression or pose: [EXPRESSIONS OR POSES, e.g. 'waving hello, laughing, sleepy under a blanket, thumbs up, shocked, heart hands']. Give every sticker a thick white die-cut border and a very subtle drop shadow so it reads as a physical vinyl sticker. Style: clean bold outlines, flat cel shading with one soft highlight, palette of [PALETTE, e.g. 'pastel pink, mint and butter yellow']. [OPTIONAL: add a short caption under each sticker, e.g. 'Hi!', 'LOL', 'Nap time', and spell each exactly as written.] Plain white background, no other text, square 1:1 canvas."
-  },
-  {
-    id: "trend-pixel-art-avatar",
-    category: "AI Image & Art Trends",
-    title: "AI Prompt for a 16-Bit Pixel Art Avatar From a Photo",
-    description: "Converts a headshot into a retro 16-bit video game portrait with a limited color palette and crisp square pixels, ideal for gaming profiles, Discord and Twitch.",
-    tags: ["pixel art", "16-bit", "gaming avatar", "ai image trend", "retro game"],
-    prompt: "Convert the person in the attached photo into a 16-bit pixel art character portrait in the style of a classic 1990s role-playing game. Use a strict pixel grid: every pixel square and visible, no anti-aliasing, no blur and no smooth gradients. Limit the palette to about [NUMBER, e.g. 24] colors and use clean 1-pixel dark outlines. Frame: head and shoulders in three-quarter view, facing [LEFT OR RIGHT]. Keep recognizable features: [FEATURES, e.g. 'shoulder-length wavy hair, beard, silver earring']. Add a game-character twist: [CLASS OR THEME, e.g. 'a wizard's hooded cloak with a glowing rune' or 'a sci-fi pilot jacket']. Background: a simple dithered [BACKGROUND, e.g. 'twilight forest'] scene inside a decorative pixel UI frame with an empty name plate. Render at a low base resolution such as 128x128 and upscale with nearest-neighbor so the pixels stay perfectly sharp. Square 1:1."
   },
   {
     id: "trend-professional-headshot",
