@@ -54,7 +54,7 @@
       "name": "Which framework should I choose — AIDA, PAS, or Before-After-Bridge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "AIDA works well for awareness-stage ads where you're introducing a product to a cold audience. PAS is highly effective for problem-aware audiences who already feel the pain point you're solving — it tends to perform well for service businesses and B2B offers. Before-After-Bridge is a strong choice for transformation-driven products like fitness, courses, or productivity tools, since it leans on vivid contrast between \"before\" and \"after\" states. If you're unsure, start with AIDA — it's the most versatile of the three."
+        "text": "AIDA works well for awareness-stage ads where you're introducing a product to a cold audience. PAS is highly effective for problem-aware audiences who already feel the pain point you're solving, such as a service that removes an obvious hassle. Before-After-Bridge is a strong choice for transformation-driven products like fitness, courses, or productivity tools, since it leans on vivid contrast between \"before\" and \"after\" states. If you're unsure, start with AIDA — it's the most versatile of the three."
       }
     },
     {
@@ -78,7 +78,7 @@
       "name": "How is this different from just typing a quick prompt into ChatGPT or Gemini myself?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Most people typing directly into ChatGPT write something like \"write me a Facebook ad for my product\" — which produces generic, cliché-heavy copy because the model has almost nothing to work with. This generator instead assembles a senior-copywriter role, a proven framework (AIDA/PAS/BAB), platform-specific character and format limits, a worked example to lock the output style, and a hard-constraint list that explicitly bans overused AI phrases like \"unlock,\" \"game-changer,\" and \"in today's fast-paced world.\" That extra structure is what separates copy that sounds obviously AI-written from copy that reads like it came from a real copywriter — and it's the exact same prompt whether you paste it into ChatGPT, Gemini, or Claude."
+        "text": "Most people typing directly into ChatGPT write something like \"write me a Facebook ad for my product\" — which produces generic, cliché-heavy copy because the model has almost nothing to work with. This generator instead assembles a senior-copywriter role, a proven framework (AIDA/PAS/BAB), platform-specific character and format limits, a worked example to lock the output style, and a hard-constraint list that explicitly bans overused AI phrases like \"unlock,\" \"game-changer,\" and \"in today's fast-paced world.\" In our test on this page, a plain prompt invented qualifications, a free quote and extra services, while this tool's prompt kept to the facts in the brief. It's the same prompt whether you paste it into ChatGPT, Gemini, or Claude."
       }
     },
     {
@@ -202,6 +202,82 @@
           </div>
         </div>
 
+        <section class="prose">
+          <h2>We tested it: one Google Ads brief, with and without this tool</h2>
+          <p>Test business: <strong>BrightPaws, a mobile dog grooming van in Leeds. "We come to your house, appointments take 60 to 90 minutes, and you book online."</strong> Settings: Google Search Ads, Professional tone, PAS framework, 1 variation.</p>
+          <p class="muted">How we tested: Claude Sonnet 5.5, 23 December 2026, in a fresh chat with no memory or custom instructions. The only system message was "You are a helpful assistant" and the date. Each prompt was run once, so treat this as one example, not an average. We measured every length with our <a href="/tools/character-limit-checker">Character Limit Checker</a>, not the AI's own counts.</p>
+          <h3>A plain one-line prompt</h3>
+          <p>We asked: "Write a Google search ad for my mobile dog grooming business in Leeds." The answer looked good. It had 11 headlines and 4 descriptions, all within Google's 30 and 90 character limits. But it advertised things we never said: <strong>"qualified" and "insured" groomers, a "free quote", a "fully equipped van", and baths, de-shedding and nail clips.</strong> It flagged "qualified" and "insured" at the end, but not the rest. Copy it as it is, and you might be promising services you don't offer.</p>
+          <details class="prompt-example">
+            <summary>See the plain prompt's full answer</summary>
+            <pre class="output-block"># Google Search Ad: Mobile Dog Grooming, Leeds
+
+## Headlines (max 30 characters each)
+1. Mobile Dog Groomer in Leeds
+2. We Come to Your Door
+3. Stress-Free Grooming at Home
+4. Book Your Groom Online Today
+5. Fully Equipped Grooming Van
+6. One-to-One Pet Pampering
+7. Gentle, Qualified Groomers
+8. Serving All of Leeds &amp; Nearby
+9. No Cages. No Stress.
+10. Leeds Dog Grooming at Home
+11. Get a Free Quote Today
+
+## Descriptions (max 90 characters each)
+1. Professional mobile dog grooming across Leeds. We bring the salon to your door.
+2. Baths, trims, de-shedding &amp; nail clips in our fully equipped van. Book your slot today!
+3. Calm, one-to-one care with no kennels or waiting around. Easy online booking.
+4. Friendly, insured groomers who love dogs. Get a free quote or book your visit today.
+
+## Display URL path
+`yourwebsite.co.uk/Mobile-Dog/Grooming-Leeds`
+
+## Suggested keywords
+- [mobile dog grooming leeds]
+- &quot;dog groomer near me&quot;
+- &quot;mobile dog groomer leeds&quot;
+- &quot;dog grooming at home leeds&quot;
+- Add negatives such as *jobs, course, training, kit, salary*
+
+## Sitelink ideas
+- Prices &amp; Packages
+- Book Online
+- Areas We Cover (e.g. Headingley, Roundhay, Horsforth)
+- Customer Reviews
+
+## Before you publish
+- Headline 7 and description 4 claim &quot;qualified&quot; and &quot;insured&quot;. Only keep them if they&#x27;re true for you.
+- Add a starting price (e.g. &quot;Grooms from £XX&quot;) if you&#x27;re happy to show it, as this often improves click-through.
+- Mention any offer, like &quot;10% off your first groom&quot;, in a headline for a boost.
+
+I can also write a version with a seasonal angle, such as winter coat care, or one aimed at nervous or senior dogs.</pre>
+          </details>
+          <h3>This tool's prompt</h3>
+          <p>The first test showed a problem with this tool. It asked for only 3 headlines and 2 descriptions, but Google allows up to 15 and 4. It also made the AI label a search ad with PROBLEM, AGITATE and SOLUTION, which is no use in a search ad. We changed the tool. It now asks for 10 headlines and 4 descriptions that each work in any order, and it uses the framework only to pick the angles.</p>
+          <p>With the updated tool, all 10 headlines came in at 25 to 30 characters and all 4 descriptions at 75 to 85. Every claim came from the brief: home visits, 60 to 90 minutes and online booking. The only word to check is "professional", which appears twice. Keep it only if it's true.</p>
+          <details class="prompt-example">
+            <summary>See the tool's full answer</summary>
+            <pre class="output-block">Headline 1: Mobile Dog Grooming Leeds
+Headline 2: Groomer Comes to Your Door
+Headline 3: No Salon Drop-Offs or Waiting
+Headline 4: Book Your Dog&#x27;s Groom Online
+Headline 5: Grooming in 60 to 90 Minutes
+Headline 6: Skip the Stressful Car Ride
+Headline 7: Calmer Grooming, Familiar Home
+Headline 8: Professional Dog Grooming
+Headline 9: Grooming That Fits Your Day
+Headline 10: Overdue for a Groom? Leeds
+
+Description 1: Salon trips mean car rides and waiting. We groom your dog at home in Leeds.
+Description 2: Tangles build while you put off the salon run. Let our van come to you instead.
+Description 3: Each groom takes 60 to 90 minutes, done at your door by a professional Leeds groomer.
+Description 4: Book online in minutes and choose a time that suits you. Reserve your groom today.</pre>
+          </details>
+          <p><strong>Next step after you paste the prompt:</strong> copy the AI's answer into the <a href="/tools/character-limit-checker#gads-headline">Character Limit Checker</a>. It shows anything that's too long and whether the AI's own counts were right, and it writes a follow-up prompt to fix it.</p>
+        </section>
+
         <section class="faq">
           <h2>How to Use This Ad Copy Prompt Generator</h2>
           <details>
@@ -210,7 +286,7 @@
           </details>
           <details>
             <summary>Which framework should I choose — AIDA, PAS, or Before-After-Bridge?</summary>
-            <p>AIDA works well for awareness-stage ads where you're introducing a product to a cold audience. PAS is highly effective for problem-aware audiences who already feel the pain point you're solving — it tends to perform well for service businesses and B2B offers. Before-After-Bridge is a strong choice for transformation-driven products like fitness, courses, or productivity tools, since it leans on vivid contrast between "before" and "after" states. If you're unsure, start with AIDA — it's the most versatile of the three.</p>
+            <p>AIDA works well for awareness-stage ads where you're introducing a product to a cold audience. PAS is highly effective for problem-aware audiences who already feel the pain point you're solving, such as a service that removes an obvious hassle. Before-After-Bridge is a strong choice for transformation-driven products like fitness, courses, or productivity tools, since it leans on vivid contrast between "before" and "after" states. If you're unsure, start with AIDA — it's the most versatile of the three.</p>
           </details>
           <details>
             <summary>Why does the platform choice matter for the prompt?</summary>
@@ -222,7 +298,7 @@
           </details>
           <details>
             <summary>How is this different from just typing a quick prompt into ChatGPT or Gemini myself?</summary>
-            <p>Most people typing directly into ChatGPT write something like "write me a Facebook ad for my product" — which produces generic, cliché-heavy copy because the model has almost nothing to work with. This generator instead assembles a senior-copywriter role, a proven framework (AIDA/PAS/BAB), platform-specific character and format limits, a worked example to lock the output style, and a hard-constraint list that explicitly bans overused AI phrases like "unlock," "game-changer," and "in today's fast-paced world." That extra structure is what separates copy that sounds obviously AI-written from copy that reads like it came from a real copywriter — and it's the exact same prompt whether you paste it into ChatGPT, Gemini, or Claude.</p>
+            <p>Most people typing directly into ChatGPT write something like "write me a Facebook ad for my product" — which produces generic, cliché-heavy copy because the model has almost nothing to work with. This generator instead assembles a senior-copywriter role, a proven framework (AIDA/PAS/BAB), platform-specific character and format limits, a worked example to lock the output style, and a hard-constraint list that explicitly bans overused AI phrases like "unlock," "game-changer," and "in today's fast-paced world." In our test on this page, a plain prompt invented qualifications, a free quote and extra services, while this tool's prompt kept to the facts in the brief. It's the same prompt whether you paste it into ChatGPT, Gemini, or Claude.</p>
           </details>
           <details>
             <summary>Is this tool really free, and is my data stored anywhere?</summary>
@@ -296,6 +372,6 @@
 
 <script src="../assets/js/site.js?v=20261126"></script>
 <script src="../assets/js/newsletter.js?v=20261126"></script>
-<script src="../assets/js/tools/marketing-ad-prompt-builder.js?v=20261126"></script>
+<script src="../assets/js/tools/marketing-ad-prompt-builder.js?v=20261224"></script>
 </body>
 </html>

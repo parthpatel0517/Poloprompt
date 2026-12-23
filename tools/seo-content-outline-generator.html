@@ -54,7 +54,7 @@
       "name": "Why does search intent matter for the outline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Google ranks pages that match what the searcher actually wants to do. A reader searching an informational query wants clear explanations, while a transactional searcher wants pricing and a clear next step. Building the wrong intent into your outline is one of the most common reasons pages struggle to rank even when the keyword targeting is correct, so this tool bakes your selected intent directly into the structural guidance."
+        "text": "Google ranks pages that match what the searcher actually wants to do. A reader searching an informational query wants clear explanations, while a transactional searcher wants pricing and a clear next step. An outline built for the wrong intent answers a question the searcher isn't asking, even when the keyword is right, so this tool builds your selected intent into the structure."
       }
     },
     {
@@ -199,6 +199,236 @@
           </div>
         </div>
 
+        <section class="prose">
+          <h2>We tested it: one keyword, with and without this tool</h2>
+          <p>Test keyword: <strong>"how to descale a kettle"</strong>, with secondary keywords "descale kettle with vinegar, citric acid". Settings: How-To Guide, 800 to 1,200 words, Informational, 1 title.</p>
+          <p class="muted">How we tested: Claude Sonnet 5.5, 23 December 2026, in a fresh chat with no memory or custom instructions. The only system message was "You are a helpful assistant" and the date. Each prompt was run once, so treat this as one example, not an average. We measured every length with our <a href="/tools/character-limit-checker">Character Limit Checker</a>, not the AI's own counts.</p>
+          <h3>A plain one-line prompt</h3>
+          <p>We asked: "Write an SEO outline for a blog post about how to descale a kettle." The outline was long and thorough, but it had a factual problem. It gave <strong>baking soda</strong> its own section as a descaling method, and the title and meta description promised it as one of "4 methods". Baking soda is alkaline, so it doesn't dissolve limescale. The outline even says it "works better as a follow-up scrub", but it still sells it as a method. It also planned 1,500 to 1,900 words and ended with a generic "Final Thoughts / Conclusion" section.</p>
+          <details class="prompt-example">
+            <summary>See the plain prompt's full answer</summary>
+            <pre class="output-block"># SEO Outline: How to Descale a Kettle
+
+**Primary keyword:** how to descale a kettle
+**Secondary keywords:** descale kettle with vinegar, clean kettle with citric acid, remove limescale from kettle, how often to descale a kettle, descale electric kettle, descale stainless steel kettle
+**Search intent:** Informational / how-to
+**Target length:** 1,500–1,900 words
+**Suggested URL:** /how-to-descale-a-kettle
+
+---
+
+## Title Tag Options (≤60 characters)
+1. How to Descale a Kettle: 4 Easy Methods That Work
+2. How to Descale a Kettle (Vinegar, Lemon &amp; Citric Acid)
+3. Descale a Kettle Fast: Step-by-Step Guide
+
+## Meta Description (≤155 characters)
+Learn how to descale a kettle using vinegar, lemon, citric acid, or baking soda. Simple steps, safety tips, and how to prevent limescale buildup.
+
+---
+
+## H1: How to Descale a Kettle: 4 Simple Methods for Limescale-Free Tea and Coffee
+
+### Intro (100–150 words)
+- Hook: the white flakes in your tea, slower boil times, and a kettle that looks cloudy
+- Quick answer for featured snippet: *Fill the kettle with equal parts white vinegar and water, boil, let sit 15–30 minutes, empty, and rinse thoroughly.*
+- Promise: four methods, safety tips, and a prevention routine
+- Internal link opportunity: kitchen cleaning hub
+
+---
+
+## H2: What Is Limescale and Why Does It Build Up in Kettles?
+- Hard water minerals (calcium and magnesium carbonate) left behind as water evaporates
+- Is limescale harmful? (Generally not, but it affects taste and appearance)
+- Problems it causes: reduced efficiency, longer boil times, clogged filters, shortened element life
+- Signs your kettle needs descaling (bulleted list: white flakes, crust on element, cloudy residue, noisy boiling)
+
+## H2: What You&#x27;ll Need Before You Start
+- Checklist: descaling agent, water, soft cloth or sponge, soft brush or old toothbrush
+- Safety notes: unplug the kettle, let it cool, ventilate for vinegar odor
+- Check the manufacturer&#x27;s manual for approved cleaning agents
+
+---
+
+## H2: How to Descale a Kettle with White Vinegar
+*(Target featured snippet: numbered list)*
+1. Fill the kettle halfway with equal parts white vinegar and water
+2. Bring to a boil, then switch off
+3. Let it soak 15–30 minutes (up to an hour for heavy buildup)
+4. Pour out the solution
+5. Scrub remaining scale with a soft brush
+6. Rinse and boil fresh water 2–3 times, discarding each time
+- Tip: how to remove the vinegar smell
+- Pros/cons
+
+## H2: How to Descale a Kettle with Citric Acid
+- Ratio: about 1–2 tablespoons of citric acid powder per 500 ml–1 L water
+- Steps (boil, soak 20–30 minutes, rinse)
+- Best for: odor-sensitive users and heavy scale
+- Pros/cons
+
+## H2: How to Descale a Kettle with Lemon Juice
+- Method: lemon juice or slices plus water, boil, soak
+- Best for: light buildup and a fresh scent
+- Limitations: milder than vinegar or citric acid
+
+## H2: How to Descale a Kettle with Baking Soda
+- Note: works better as a follow-up scrub or for stains than as a primary descaler
+- Steps and caution about not mixing directly with vinegar in the kettle (neutralizes both)
+
+## H3: Method Comparison Table
+| Method | Best for | Time | Smell | Cost |
+|---|---|---|---|---|
+| White vinegar | General scale | 30 min | Strong | Low |
+| Citric acid | Heavy scale | 30 min | None | Low |
+| Lemon juice | Light scale | 30 min | Pleasant | Low |
+| Baking soda | Stains/scrubbing | 15 min | None | Low |
+| Commercial descaler | Heavy/regular use | Per label | Varies | Medium |
+
+---
+
+## H2: How to Descale Different Types of Kettles
+- **H3: Electric kettles** – keep base and cord dry; don&#x27;t submerge
+- **H3: Stainless steel kettles** – avoid abrasive scrubbers; wipe the exterior with vinegar for water spots
+- **H3: Glass kettles** – good for seeing progress; watch for cloudy residue
+- **H3: Plastic kettles** – shorter vinegar soak to reduce odor retention
+- **H3: Stovetop kettles** – can use a stronger soak; scrub inside with a soft brush
+
+## H2: How to Clean the Kettle Filter and Lid
+- Remove the mesh filter, soak in vinegar solution, brush gently
+- Wipe the lid, spout, and exterior
+
+---
+
+## H2: How Often Should You Descale a Kettle?
+- Soft water areas: every 2–3 months
+- Hard water areas: monthly or every 4–6 weeks
+- Quick reference table by water hardness
+- Tip: link to a &quot;check your water hardness&quot; resource
+
+## H2: How to Prevent Limescale Buildup
+- Empty the kettle after use; don&#x27;t leave standing water
+- Use filtered or softened water
+- Only boil what you need
+- Wipe the interior regularly
+- Use a limescale-catching accessory (kettle filter or &quot;kettle ball&quot;)
+
+## H2: Common Mistakes to Avoid
+- Using bleach or harsh chemicals
+- Skipping the rinse boils
+- Submerging the electric base
+- Using steel wool or abrasives
+- Mixing vinegar with other cleaners
+
+## H2: Troubleshooting
+- Vinegar smell persists → rinse with a water and baking soda boil
+- Scale won&#x27;t budge → repeat or extend the soak
+- Kettle still slow to boil → check the element or consider replacement
+
+---
+
+## H2: Frequently Asked Questions
+*(Use FAQ schema markup; target People Also Ask)*
+- Is it safe to drink from a kettle after descaling?
+- Can I use apple cider vinegar to descale a kettle?
+- Does descaling damage a kettle?
+- Why does my kettle get limescale so quickly?
+- Can I use Coca-Cola or other fizzy drinks to descale a kettle?
+- What&#x27;s the difference between limescale and mineral deposits?
+
+## H2: Final Thoughts / Conclusion
+- Recap: pick a method, descale regularly, rinse well
+- CTA: subscribe, download a cleaning checklist, or read related posts
+
+---
+
+## On-Page SEO Checklist
+- **Keyword placement:** primary keyword in the title, H1, first 100 words, one H2, meta description, and image alt text
+- **Images:** before/after photo, step-by-step visuals, comparison infographic (compress, use descriptive alt text, e.g., &quot;how to descale a kettle with vinegar&quot;)
+- **Schema:** HowTo schema for the main method, FAQPage schema for the FAQ section
+- **Internal links:** descaling a coffee maker, cleaning a washing machine, hard water tips, best water filter pitchers
+- **External links:** water hardness map (e.g., USGS or local utility), manufacturer care guides
+- **Featured snippet targets:** numbered vinegar steps, a 40–50 word definition of limescale, and the frequency table
+- **Readability:** short paragraphs, bulleted steps, bold key actions
+- **CTA:** related product recommendation (descaler, water filter, or kettle) with disclosure if affiliate
+
+## Related Keywords to Weave In
+- limescale remover for kettle
+- how to clean the inside of a kettle
+- remove white residue from kettle
+- natural kettle cleaner
+- how to clean a stainless steel kettle
+- hard water kettle cleaning</pre>
+          </details>
+          <h3>This tool's prompt</h3>
+          <p>The tool's outline stuck to the 800 to 1,200 word target. Its seven sections add up to 1,150 words. It covered the two methods we asked for, and it answered the baking soda question correctly in its FAQ. The title tag is 54 characters, and the AI's own count was right. It labelled the meta description "131 characters", but the description is really 128. The error is harmless here, but it's why we don't trust AI counts.</p>
+          <p>An outline is a plan, not a checked article. Before you publish, check the ratios, timings and safety advice yourself, such as the aluminium warning in Step 1.</p>
+          <details class="prompt-example">
+            <summary>See the tool's full answer</summary>
+            <pre class="output-block">**TITLE TAG:** How to Descale a Kettle: 2 Easy Methods (Under 60 min) *(54 characters)*
+
+**META DESCRIPTION:** Learn how to descale a kettle with vinegar or citric acid. Step-by-step instructions, timings, and fixes for stubborn limescale. *(131 characters)*
+
+**H1:** How to Descale a Kettle: Step-by-Step with Vinegar or Citric Acid
+
+---
+
+**INTRODUCTION (~100 words)**
+*Covers:* What limescale is (calcium and magnesium deposits left by hard water), why it matters (slower boiling, flaky bits in tea, wasted energy), and what the reader will finish with: a clean kettle in about 30-60 minutes using items already in the kitchen. Mention both methods (white vinegar, citric acid) once, and tell the reader which one to choose based on kettle material.
+
+---
+
+## H2: Step 1: Check Your Kettle Material Before Choosing a Descaler (~130 words)
+*Covers:* Why the kettle&#x27;s material decides which acid is safe, and how to identify it in 10 seconds.
+- **H3: Stainless Steel, Glass, and Plastic Kettles**
+  *Covers:* Which materials tolerate vinegar and citric acid, and why vinegar&#x27;s smell lingers longer in plastic.
+- **H3: Kettles With Exposed Aluminum or Concealed Elements**
+  *Covers:* Why acids can pit aluminum, and when to check the manual or use a milder, shorter soak.
+
+## H2: Step 2: Descale Your Kettle With Vinegar in 4 Stages (~250 words)
+*Covers:* The full white vinegar method, written so a reader could follow it with the kettle in front of them.
+- **H3: The Vinegar-to-Water Ratio That Works**
+  *Covers:* A 1:1 mix of white vinegar and water, filled to about the halfway mark and never above the max line.
+- **H3: Boil, Soak, and Scrub Timing**
+  *Covers:* Bring to a boil, switch off, soak 15-20 minutes (longer for heavy buildup), then use a soft brush on remaining flakes.
+- **H3: Getting Rid of the Vinegar Smell**
+  *Covers:* Rinsing, then boiling two full kettles of fresh water and discarding both before drinking from it.
+
+## H2: Step 3: Use Citric Acid for Heavy Buildup and No Lingering Smell (~220 words)
+*Covers:* The citric acid method as the better option for thick scale and for people bothered by vinegar&#x27;s odor.
+- **H3: How Much Citric Acid Powder to Use**
+  *Covers:* Roughly 1-2 tablespoons per 500 ml-1 liter of water, dissolved fully before heating, and where to buy it (grocery baking aisle or online).
+- **H3: Vinegar vs. Citric Acid: Which Works Faster?**
+  *Covers:* A quick comparison on cleaning power, smell, cost, and material safety, in a short table or bullet list.
+
+## H2: Step 4: Rinse and Test So Your Next Cup Doesn&#x27;t Taste Like Cleaner (~100 words)
+*Covers:* A concrete rinse routine (rinse twice, boil fresh water once or twice, discard), plus a quick check that the heating element and base are visibly clear of residue.
+
+## H2: Step 5: Descale on a Schedule Based on Your Water Hardness (~130 words)
+*Covers:* How to match frequency to your water type, with examples (monthly in hard water areas, every 2-3 months in soft water), how to look up local hardness, and one habit that slows buildup (emptying the kettle after use instead of reboiling old water).
+
+## H2: Troubleshooting and FAQ: When Descaling Doesn&#x27;t Go as Planned (~220 words)
+*Covers:* Short, direct answers to real follow-up problems.
+- **H3: Why Is There Still Limescale After Descaling?**
+  *Covers:* Repeating the soak, using a stronger citric acid mix, or gently scrubbing the spout filter.
+- **H3: Can I Descale a Kettle With Lemon Juice or Baking Soda?**
+  *Covers:* Lemon juice contains citric acid but at a low concentration, so it&#x27;s a weaker substitute. Baking soda is alkaline and doesn&#x27;t dissolve limescale.
+- **H3: Is It Safe to Drink Water Boiled After Descaling?**
+  *Covers:* Safe once rinsed and the rinse boils are discarded, as both acids are food-safe.
+- **H3: What Should I Do About the Kettle&#x27;s Limescale Filter?**
+  *Covers:* Removing the mesh filter and soaking it separately in the same solution.
+
+---
+
+**WORD COUNT TOTAL:** ~1,150 words (Intro 100 + Step 1 130 + Step 2 250 + Step 3 220 + Step 4 100 + Step 5 130 + FAQ 220)
+
+**SECONDARY KEYWORD PLACEMENT**
+- *descale kettle with vinegar:* Intro, Step 2 heading and body, Step 3 comparison, FAQ.
+- *citric acid:* Intro, Step 1 material guidance, Step 3 heading and body, Step 5 (stubborn buildup), FAQ (lemon juice answer).</pre>
+          </details>
+          <p><strong>Next step after you paste the prompt:</strong> copy the AI's answer into the <a href="/tools/character-limit-checker#seo-title">Character Limit Checker</a>. It shows anything that's too long and whether the AI's own counts were right, and it writes a follow-up prompt to fix it.</p>
+        </section>
+
         <section class="faq">
           <h2>FAQ: SEO Content Outline Prompts</h2>
           <details>
@@ -207,7 +437,7 @@
           </details>
           <details>
             <summary>Why does search intent matter for the outline?</summary>
-            <p>Google ranks pages that match what the searcher actually wants to do. A reader searching an informational query wants clear explanations, while a transactional searcher wants pricing and a clear next step. Building the wrong intent into your outline is one of the most common reasons pages struggle to rank even when the keyword targeting is correct, so this tool bakes your selected intent directly into the structural guidance.</p>
+            <p>Google ranks pages that match what the searcher actually wants to do. A reader searching an informational query wants clear explanations, while a transactional searcher wants pricing and a clear next step. An outline built for the wrong intent answers a question the searcher isn't asking, even when the keyword is right, so this tool builds your selected intent into the structure.</p>
           </details>
           <details>
             <summary>Should I add secondary keywords even if I'm not sure which ones to use?</summary>

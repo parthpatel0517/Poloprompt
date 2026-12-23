@@ -46,7 +46,7 @@
       "name": "Why do I need a different prompt for each marketplace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Amazon, Shopify, Etsy, and Meesho each have different algorithms, character limits, and shopper expectations. Amazon rewards keyword-dense titles and exactly five scannable bullet points because of how its search and mobile app render listings. Shopify stores are self-hosted, so the priority shifts to on-page SEO and a persuasive brand-voice description. Etsy buyers respond to handmade, story-driven language and expect materials/dimensions up front. Meesho's audience is highly price-sensitive and browses mostly on mobile, so short, plain-language bullets convert better than elaborate copy. This tool bakes those differences directly into the generated prompt."
+        "text": "Amazon, Shopify, Etsy, and Meesho each have different algorithms, character limits, and shopper expectations. Amazon rewards keyword-dense titles and exactly five scannable bullet points because of how its search and mobile app render listings. Shopify stores are self-hosted, so the priority shifts to on-page SEO and a persuasive brand-voice description. Etsy buyers respond to handmade, story-driven language and expect materials/dimensions up front. Meesho's audience is highly price-sensitive and browses mostly on mobile, so the prompt asks for short, plain-language bullets. This tool bakes those differences directly into the generated prompt."
       }
     },
     {
@@ -192,11 +192,92 @@
           </div>
         </div>
 
+        <section class="prose">
+          <h2>We tested it: one Shopify product, with and without this tool</h2>
+          <p>Test product: <strong>"Stonewashed linen apron with an adjustable neck strap, two front pockets and cross-back ties. One size, 4 colours."</strong> Settings: Shopify, Durable and Lightweight ticked, 1 option.</p>
+          <p class="muted">How we tested: Claude Sonnet 5.5, 23 December 2026, in a fresh chat with no memory or custom instructions. The only system message was "You are a helpful assistant" and the date. Each prompt was run once, so treat this as one example, not an average. We measured every length with our <a href="/tools/character-limit-checker">Character Limit Checker</a>, not the AI's own counts.</p>
+          <h3>A plain one-line prompt</h3>
+          <p>We asked: "Write a Shopify product description for my linen apron." The answer read well, but it stated things we never gave it as facts: <strong>"100% European flax linen", "quick-drying", "machine washable"</strong> and a full set of care instructions. It used [XX] placeholders for the measurements, which helps. But it only admitted the flax origin was a guess in a note at the very end, after stating it as fact in the listing.</p>
+          <details class="prompt-example">
+            <summary>See the plain prompt's full answer</summary>
+            <pre class="output-block"># Linen Apron Product Description
+
+**Title:** The Everyday Linen Apron | Stonewashed, Adjustable, Built to Last
+
+---
+
+**Description:**
+
+Cook, bake, garden, or create in an apron that gets softer with every wash.
+
+Made from 100% pure linen, our apron is breathable, durable, and naturally beautiful. The stonewashed finish gives it a relaxed, lived-in feel from day one, while the fabric&#x27;s natural texture adds effortless style to any kitchen or studio.
+
+**Why you&#x27;ll love it**
+
+- **Soft from the start:** Pre-washed linen that&#x27;s gentle on skin and only improves with age
+- **Breathable and lightweight:** Stays comfortable during long cooking sessions or warm days
+- **Fully adjustable:** Cross-back straps (or an adjustable neck strap) fit a range of body types
+- **Deep front pockets:** Room for your phone, tea towel, pruning shears, or tools
+- **Quick-drying and durable:** Strong fibers stand up to daily use and frequent laundering
+- **Easy to care for:** Machine washable and gets better with time
+
+**Details**
+
+- Material: 100% European flax linen
+- Length: [XX] in / [XX] cm
+- Width: [XX] in / [XX] cm
+- Strap: Adjustable, up to [XX] in / [XX] cm
+- Colors: [list colors]
+- One size fits most
+
+**Care instructions**
+
+Machine wash cold on a gentle cycle. Tumble dry low or line dry. Iron on medium heat while slightly damp for a crisp finish, or leave it rumpled for a relaxed look. Natural wrinkling is part of linen&#x27;s charm.
+
+**Perfect for**
+
+Home cooks, bakers, gardeners, potters, baristas, florists, and anyone who loves quality, simple design. It also makes a thoughtful housewarming, wedding, or holiday gift.
+
+---
+
+**SEO suggestions**
+
+- **Meta title:** Linen Apron with Pockets | Stonewashed Adjustable Kitchen Apron
+- **Meta description:** Shop our 100% linen apron with deep pockets and adjustable straps. Soft, breathable, and durable for cooking, baking, gardening, and more.
+- **Tags:** linen apron, kitchen apron, cooking apron, gardening apron, gift for cooks, housewarming gift, natural fabric
+
+---
+
+I used placeholders for dimensions, colors, and a few details (such as the European flax origin, strap style, and pockets). If you share the real specs, your brand voice, or your target customer, I can tailor it further, or write a shorter version for a collection page or ad.</pre>
+          </details>
+          <h3>This tool's prompt</h3>
+          <p>The first test showed a gap in this tool. It banned invented certifications and specs, but the AI still claimed the apron fits "whether you're 5'2" or 6'3"". We changed the rule. The prompt now bans invented measurements, materials and fit claims, and tells the AI to write [ADD: detail] when something buyers need is missing.</p>
+          <p>With the updated tool, the listing used only the details we gave it. It left [ADD] markers for the colour names, the dimensions, the care instructions and the size range. The title is 56 characters, under the 70 the prompt asks for. The meta description is 141, under Google's usual 155.</p>
+          <details class="prompt-example">
+            <summary>See the tool's full answer</summary>
+            <pre class="output-block">**Title**
+Stonewashed Linen Apron with Pockets and Cross-Back Ties
+
+**Bullet Points**
+- **Cross-back ties** take the weight off your neck and stay put while you move around the kitchen.
+- **Adjustable neck strap** lets you set the length so the apron sits where you want it.
+- **Two front pockets** keep a tea towel, phone, or small tools within easy reach.
+- **Lightweight, durable linen** is stonewashed for a soft, broken-in feel and built to handle regular wear. One size, available in 4 colours: [ADD: colour names].
+
+**Description**
+Meet the apron that works as hard as you do. Stonewashed linen feels soft from day one, stays light on your shoulders, and holds up through long cooking sessions, garden days, and studio work. Cross-back ties, an adjustable neck strap, and two roomy front pockets keep everything comfortable and close at hand. [ADD: dimensions, care instructions, and size range it fits]
+
+**Meta Description**
+Stonewashed linen apron with adjustable neck strap, two pockets, and cross-back ties. Lightweight, durable, one size, in 4 colours. Shop now.</pre>
+          </details>
+          <p><strong>Next step after you paste the prompt:</strong> copy the AI's answer into the <a href="/tools/character-limit-checker#seo-meta">Character Limit Checker</a>. It shows anything that's too long and whether the AI's own counts were right, and it writes a follow-up prompt to fix it.</p>
+        </section>
+
         <section class="faq">
           <h2>FAQ: E-commerce Product Description Prompts</h2>
           <details>
             <summary>Why do I need a different prompt for each marketplace?</summary>
-            <p>Amazon, Shopify, Etsy, and Meesho each have different algorithms, character limits, and shopper expectations. Amazon rewards keyword-dense titles and exactly five scannable bullet points because of how its search and mobile app render listings. Shopify stores are self-hosted, so the priority shifts to on-page SEO and a persuasive brand-voice description. Etsy buyers respond to handmade, story-driven language and expect materials/dimensions up front. Meesho's audience is highly price-sensitive and browses mostly on mobile, so short, plain-language bullets convert better than elaborate copy. This tool bakes those differences directly into the generated prompt.</p>
+            <p>Amazon, Shopify, Etsy, and Meesho each have different algorithms, character limits, and shopper expectations. Amazon rewards keyword-dense titles and exactly five scannable bullet points because of how its search and mobile app render listings. Shopify stores are self-hosted, so the priority shifts to on-page SEO and a persuasive brand-voice description. Etsy buyers respond to handmade, story-driven language and expect materials/dimensions up front. Meesho's audience is highly price-sensitive and browses mostly on mobile, so the prompt asks for short, plain-language bullets. This tool bakes those differences directly into the generated prompt.</p>
           </details>
           <details>
             <summary>What should I put in the "Product Name &amp; Core Material/Feature" field?</summary>
@@ -286,6 +367,6 @@
 
 <script src="../assets/js/site.js?v=20261126"></script>
 <script src="../assets/js/newsletter.js?v=20261126"></script>
-<script src="../assets/js/tools/ecommerce-product-description-generator.js?v=20261126"></script>
+<script src="../assets/js/tools/ecommerce-product-description-generator.js?v=20261224"></script>
 </body>
 </html>

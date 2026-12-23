@@ -46,7 +46,7 @@
       "name": "Why does the tool ask for 3 hook options instead of just one?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The hook — the first line viewers see or hear — is the single biggest factor in whether someone stops scrolling. Different angles (a bold claim, a relatable pain point, a curiosity gap) resonate with different audiences, so generating multiple distinct options gives you a genuine choice to A/B test rather than committing to the AI's first guess. The prompt also includes a worked example and a ban on overused caption clichés like \"unlock\" and \"it's giving ___,\" which is what typically separates a hook that sounds like a real creator wrote it from one that reads as obviously AI-generated — a plain \"write me an Instagram caption\" prompt has no such guardrails."
+        "text": "The hook — the first line viewers see or hear — is the single biggest factor in whether someone stops scrolling. Different angles (a bold claim, a relatable pain point, a curiosity gap) resonate with different audiences, so generating multiple distinct options gives you a genuine choice to A/B test rather than committing to the AI's first guess. The prompt also includes a worked example and a ban on overused caption clichés like \"unlock\" and \"it's giving ___.\" In our test on this page, a plain \"write an Instagram Reels caption\" prompt returned 12 hashtags and 14 emoji, while this tool's prompt returned 5 hashtags and 1 emoji."
       }
     },
     {
@@ -62,7 +62,7 @@
       "name": "How does the \"Goal\" selection change the output?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The goal you choose determines what the call-to-action at the end of the caption asks the viewer to do. A \"Grow Followers\" goal produces a follow-focused CTA, while \"Drive Website Clicks\" produces a link-focused CTA, and so on. Matching your CTA to your actual goal (instead of using a generic \"check it out!\") measurably improves conversion on the action you actually care about."
+        "text": "The goal you choose determines what the call-to-action at the end of the caption asks the viewer to do. A \"Grow Followers\" goal produces a follow-focused CTA, while \"Drive Website Clicks\" produces a link-focused CTA, and so on. Matching your CTA to your actual goal (instead of using a generic \"check it out!\") makes it clear what you want people to do next."
       }
     },
     {
@@ -196,11 +196,75 @@
           </div>
         </div>
 
+        <section class="prose">
+          <h2>We tested it: one Reels topic, with and without this tool</h2>
+          <p>Test topic: <strong>"3 mistakes people make when repotting a houseplant"</strong>. Settings: Instagram Reels, Grow Followers, Educational, 3 hooks.</p>
+          <p class="muted">How we tested: Claude Sonnet 5.5, 23 December 2026, in a fresh chat with no memory or custom instructions. The only system message was "You are a helpful assistant" and the date. Each prompt was run once, so treat this as one example, not an average. We measured every length with our <a href="/tools/character-limit-checker">Character Limit Checker</a>, not the AI's own counts.</p>
+          <h3>A plain one-line prompt</h3>
+          <p>We asked: "Write an Instagram Reels caption about mistakes people make when repotting houseplants." The tips were sensible, but the caption <strong>can't be posted as written</strong>. It has 12 hashtags, and since December 2025 Instagram has been limiting posts to 5. It also used 14 emoji, and it listed 8 mistakes, which is a lot for one Reel.</p>
+          <details class="prompt-example">
+            <summary>See the plain prompt's full answer</summary>
+            <pre class="output-block">🌱 Stop killing your plants with kindness! 🪴
+
+Here are the repotting mistakes I see ALL the time:
+
+❌ Going too big on the pot. More soil = more water held = soggy roots. Size up only 1–2 inches!
+❌ No drainage hole. Pretty pot, dead plant. Use a nursery pot inside if you love the look.
+❌ Packing the soil down hard. Roots need air! Lightly settle it, don&#x27;t smash it.
+❌ Using garden soil. It&#x27;s too heavy for indoor plants. Grab a proper potting mix (add perlite or bark for extra drainage).
+❌ Repotting when it&#x27;s not needed. No roots poking out the bottom? It might be happy right where it is.
+❌ Skipping the root check. Gently loosen tangled roots and trim any mushy, brown ones.
+❌ Watering heavily right away (for some plants). Succulents and cacti like a few days to settle first.
+❌ Repotting at the wrong time. Spring and early summer are best, when plants are actively growing.
+
+💬 Which one have you been guilty of? Tell me below! 👇
+
+Save this for your next repotting day 📌 and follow for more plant tips 🌿
+
+#houseplants #plantcare #repotting #plantparent #planttips #indoorplants #plantsofinstagram #plantlover #houseplantcare #urbanjungle #planttok #plantmistakes</pre>
+          </details>
+          <h3>This tool's prompt</h3>
+          <p>The first test showed a flaw in this tool. Its rule that every hook must "reference a specific, concrete moment" led the AI to invent a first-person story: "I repotted my monstera… three weeks later its leaves started yellowing." Posting that would mean claiming something that didn't happen to you. We changed the rule. Hooks now have to be concrete, built from your topic, and written as "you" scenarios, not invented stories.</p>
+          <p>With the updated tool, you get 3 hooks with different angles, a caption that covers exactly 3 mistakes, 1 emoji and exactly 5 hashtags. The caption is 1,050 characters, well under Instagram's 2,200.</p>
+          <details class="prompt-example">
+            <summary>See the tool's full answer</summary>
+            <pre class="output-block">**HOOKS**
+
+1. (Curiosity) &quot;You gave your plant a bigger pot, and that&#x27;s exactly why its leaves are turning yellow.&quot;
+
+2. (Bold claim) &quot;That pot you just bought is too big. Your plant&#x27;s roots will pay for it.&quot;
+
+3. (Relatable pain) &quot;POV: you repotted your plant on Sunday, and by Wednesday it&#x27;s drooping and you have no idea why.&quot;
+
+**CAPTION**
+
+3 repotting mistakes that quietly hurt your houseplant:
+
+**1. Going up too many pot sizes.**
+A huge pot holds more soil than the roots can use, so water sits around the roots and they start to rot. Move up just 1-2 inches in diameter.
+
+**2. Using pots with no drainage hole.**
+Even good soil can&#x27;t fix standing water at the bottom. If you love a pot without holes, keep your plant in its plastic nursery pot and set it inside as a decorative cover.
+
+**3. Packing the soil down hard.**
+Pressing soil tightly squeezes out the air pockets roots need to breathe. Fill gently, tap the pot on the table, and water to settle the soil.
+
+Bonus takeaway: a plant that droops a bit after repotting is usually stressed, not dying. Give it a few weeks before you change anything. 🌱
+
+Save this for your next repotting day, so you can check it before you open the bag of soil.
+
+**CTA:** Follow for more simple, step-by-step plant care lessons that help you keep your houseplants alive and growing.
+
+#houseplants #plantcare #repotting #indoorplantcare #plantmistakes</pre>
+          </details>
+          <p><strong>Next step after you paste the prompt:</strong> copy the AI's answer into the <a href="/tools/character-limit-checker#ig-caption">Character Limit Checker</a>. It shows anything that's too long and whether the AI's own counts were right, and it writes a follow-up prompt to fix it.</p>
+        </section>
+
         <section class="faq">
           <h2>FAQ: Social Caption &amp; Hook Prompts</h2>
           <details>
             <summary>Why does the tool ask for 3 hook options instead of just one?</summary>
-            <p>The hook — the first line viewers see or hear — is the single biggest factor in whether someone stops scrolling. Different angles (a bold claim, a relatable pain point, a curiosity gap) resonate with different audiences, so generating multiple distinct options gives you a genuine choice to A/B test rather than committing to the AI's first guess. The prompt also includes a worked example and a ban on overused caption clichés like "unlock" and "it's giving ___," which is what typically separates a hook that sounds like a real creator wrote it from one that reads as obviously AI-generated — a plain "write me an Instagram caption" prompt has no such guardrails.</p>
+            <p>The hook — the first line viewers see or hear — is the single biggest factor in whether someone stops scrolling. Different angles (a bold claim, a relatable pain point, a curiosity gap) resonate with different audiences, so generating multiple distinct options gives you a genuine choice to A/B test rather than committing to the AI's first guess. The prompt also includes a worked example and a ban on overused caption clichés like "unlock" and "it's giving ___." In our test on this page, a plain "write an Instagram Reels caption" prompt returned 12 hashtags and 14 emoji, while this tool's prompt returned 5 hashtags and 1 emoji.</p>
           </details>
           <details>
             <summary>Why do captions need different formatting for each platform?</summary>
@@ -208,7 +272,7 @@
           </details>
           <details>
             <summary>How does the "Goal" selection change the output?</summary>
-            <p>The goal you choose determines what the call-to-action at the end of the caption asks the viewer to do. A "Grow Followers" goal produces a follow-focused CTA, while "Drive Website Clicks" produces a link-focused CTA, and so on. Matching your CTA to your actual goal (instead of using a generic "check it out!") measurably improves conversion on the action you actually care about.</p>
+            <p>The goal you choose determines what the call-to-action at the end of the caption asks the viewer to do. A "Grow Followers" goal produces a follow-focused CTA, while "Drive Website Clicks" produces a link-focused CTA, and so on. Matching your CTA to your actual goal (instead of using a generic "check it out!") makes it clear what you want people to do next.</p>
           </details>
           <details>
             <summary>Can I use the same prompt for multiple posts on the same topic?</summary>
@@ -286,6 +350,6 @@
 
 <script src="../assets/js/site.js?v=20261126"></script>
 <script src="../assets/js/newsletter.js?v=20261126"></script>
-<script src="../assets/js/tools/social-caption-generator.js?v=20261126"></script>
+<script src="../assets/js/tools/social-caption-generator.js?v=20261224"></script>
 </body>
 </html>

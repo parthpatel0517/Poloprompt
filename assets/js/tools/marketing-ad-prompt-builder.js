@@ -8,8 +8,8 @@
   };
 
   var platformSpecs = {
-    "Meta Ads": "Format: Facebook/Instagram feed ad. Include a primary text (max 125 words), a short headline (under 40 characters), and a description line (under 30 characters). Keep paragraphs short and mobile-friendly.",
-    "Google Search Ads": "Format: Google Search ad. Provide 3 headlines (max 30 characters each) and 2 description lines (max 90 characters each), all keyword-relevant and benefit-driven.",
+    "Meta Ads": "Format: Facebook/Instagram feed ad. Include a primary text that makes its point in the first 125 characters, since that is about what shows before \"See more\", a short headline (under 40 characters), and a description line (under 30 characters). Keep paragraphs short and mobile-friendly.",
+    "Google Search Ads": "Format: Google Search ad. Provide 10 headlines (max 30 characters each) and 4 descriptions (max 90 characters each), all keyword-relevant and benefit-driven. Google mixes and matches them, so each one must make sense on its own and in any order, and no two may say the same thing. Label them Headline 1-10 and Description 1-4. Use the framework to choose the angles, not as section labels.",
     "YouTube Script": "Format: 30-second YouTube pre-roll video script. Write it as spoken dialogue with short scene/visual cues in brackets, structured for a hook in the first 5 seconds.",
     "Instagram Reels": "Format: 15-30 second Instagram Reels script. Include an on-screen hook text for the first 2 seconds, spoken voiceover lines, and a suggested trending-audio style/pacing note."
   };
@@ -57,7 +57,7 @@
       "- Every sentence must pass this test: would a skeptical buyer roll their eyes at it? If yes, rewrite it.",
       "",
       "OUTPUT INSTRUCTIONS:",
-      "- Return only the final ad copy" + (count > 1 ? ", split into the " + count + " labeled variations" : "") + ", clearly labeled by section using the framework's own labels (e.g. PROBLEM:, AGITATE:, SOLUTION:).",
+      "- Return only the final ad copy" + (count > 1 ? ", split into the " + count + " labeled variations" : "") + (data.platform === "Google Search Ads" ? ", using the Headline and Description labels above." : ", clearly labeled by section using the framework's own labels (e.g. PROBLEM:, AGITATE:, SOLUTION:)."),
       "- Do not include a preamble like \"Sure, here's your ad copy\" — start directly with the labeled content.",
       "- Make every word earn its place; cut filler.",
       "- End with one strong, specific call-to-action — not a generic \"Learn more\" unless the platform genuinely requires it.",
