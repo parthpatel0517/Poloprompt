@@ -554,3 +554,31 @@ pre.output-block{
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
+
+/* ---------- Character limit checker ---------- */
+.custom-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 14px}
+.limit-summary{font-weight:600;margin:0 0 12px}
+.limit-summary.all-good{color:var(--success)}
+.limit-summary.has-problems{color:var(--danger)}
+.limit-issues{margin:0 0 16px;padding-left:1.2em;font-size:.9rem;color:var(--text)}
+.limit-issues li{margin-bottom:.35em}
+.limit-items{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px;counter-reset:limit}
+.limit-items li{border:1px solid var(--border);border-left:4px solid var(--success);border-radius:var(--radius-sm);padding:10px 12px;background:var(--surface);min-width:0}
+.limit-items li.is-over{border-left-color:var(--danger)}
+.limit-items li.is-soft{border-left-color:#f59e0b}
+.limit-items li.is-extra{opacity:.65}
+.limit-row{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;margin-bottom:4px}
+.limit-count{font-family:var(--font-mono);font-weight:600}
+.limit-items .is-ok .limit-status{color:var(--success)}
+.limit-items .is-over .limit-status{color:var(--danger)}
+.limit-items .is-soft .limit-status{color:#f59e0b}
+.limit-text{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.95rem}
+.limit-text mark{background:color-mix(in srgb,var(--danger) 25%,transparent);color:inherit;border-radius:3px;text-decoration:line-through;text-decoration-color:var(--danger)}
+.limit-claim{display:inline-block;margin:6px 8px 0 0;font-size:.78rem;padding:2px 8px;border-radius:999px;border:1px solid var(--border)}
+.limit-claim.is-wrong{border-color:var(--danger);color:var(--danger)}
+.limit-claim.is-right{color:var(--text-muted)}
+.limit-note{display:block;margin-top:6px;font-size:.82rem;color:var(--text-muted)}
+.limit-table-wrap{overflow-x:auto;max-width:100%;margin:16px 0}
+.limit-table-wrap table{width:100%;border-collapse:collapse;font-size:.88rem}
+.limit-table-wrap th,.limit-table-wrap td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+.limit-table-wrap th{background:var(--surface)}
