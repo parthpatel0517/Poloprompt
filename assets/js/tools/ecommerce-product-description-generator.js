@@ -44,7 +44,7 @@
       "",
       "HARD CONSTRAINTS:",
       "- Never use these overused listing clichés or close variants of them: " + BANNED_PHRASES + ".",
-      "- Do not claim certifications, awards, or specs that weren't given to you above.",
+      "- Do not claim certifications, awards, specs, measurements, materials or who it fits unless they were given to you above. If buyers need a detail that is missing, such as size or care, write [ADD: detail] instead of guessing.",
       "- No keyword-stuffed run-on sentences — every bullet must read naturally out loud.",
       "- Do not use ALL CAPS for more than the first 2-4 words of a bullet.",
       "",
