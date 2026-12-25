@@ -582,3 +582,9 @@ pre.output-block{
 .limit-table-wrap table{width:100%;border-collapse:collapse;font-size:.88rem}
 .limit-table-wrap th,.limit-table-wrap td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
 .limit-table-wrap th{background:var(--surface)}
+
+/* ---------- Image prompt converter ---------- */
+.convert-examples{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:.85rem}
+.convert-list{margin:0 0 18px;padding-left:1.2em;font-size:.92rem}
+.convert-list li{margin-bottom:.4em}
+.convert-warnings li::marker{color:#f59e0b}
