@@ -167,5 +167,14 @@ var IMAGE_TRENDS = [
     prompt: "Repaint this photo as a loose watercolor portrait: soft transparent washes, colors blooming and bleeding at the edges, a few confident pencil sketch lines showing through, areas of untouched white paper, and visible cold-press paper texture. Keep the palette fresh and light with deeper pigment only around the eyes and hair. Keep the person's face, pose and outfit recognizable from the original photo.",
     tags: ["Painting", "Watercolor", "Fine Art", "Portrait"],
     sort_order: 18
+  },
+  {
+    id: "trend-photobooth-strip",
+    theme: "Vintage Photo Booth Strip",
+    description: "Four grainy, slightly-overexposed frames of candid expressions stacked in a classic mall-photobooth strip.",
+    image_url: "https://picsum.photos/seed/poloprompt-photobooth-strip/640/480",
+    prompt: "Turn this photo into a classic vintage photo booth strip: four vertically stacked frames of the same person in front of a plain curtain backdrop, each frame showing a different candid expression (natural smile, laughing, silly face, close-up), with warm grainy film texture, soft overexposed on-camera flash, thin black dividing borders, slightly rounded white outer edges, and a small printed date stamp near the bottom. Keep the person's face, hairstyle, and outfit recognizable and consistent across all four frames.",
+    tags: ["Retro", "Photo Booth", "Film Grain", "Nostalgic", "Portrait"],
+    sort_order: 19
   }
 ];
