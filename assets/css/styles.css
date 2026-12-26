@@ -1015,35 +1015,15 @@ html.fx .hero-visual .demo-card{animation:fx-card-bob 7s ease-in-out infinite}
 .reel.is-paused *,.reel.is-paused *::before,.reel.is-paused *::after{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.reel-rain{display:none}}
 
-/* ---------- Holiday season (html.festive: 1 Dec - 7 Jan) ---------- */
-html:not(.festive) .festive-only{display:none!important}
-html.festive .logo{position:relative}
-html.festive .logo::after{
-  content:"";position:absolute;left:-7px;top:-13px;width:30px;height:24px;pointer-events:none;transform:rotate(-18deg);
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 48'%3E%3Cpath d='M6 36Q14 6 40 4Q54 4 56 18Q48 14 44 20Q42 30 44 38Z' fill='%23d42a2a'/%3E%3Crect x='2' y='32' width='46' height='12' rx='6' fill='%23fffaf0'/%3E%3Ccircle cx='55' cy='19' r='5.5' fill='%23fffaf0'/%3E%3C/svg%3E") center/contain no-repeat;
-}
-.festive-banner{margin-top:12px}
-.festive-banner:hover{border-color:#c0362c}
-.festive-banner .trend-banner-tag{background:#c0362c}
-.festive-banner .trend-banner-arrow{color:#c0362c}
-.lion3d > .santa-hat{transform:translateZ(var(--z))}
-.snow{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
-.snow i{
-  position:absolute;top:-12px;border-radius:50%;background:#fff;
-  box-shadow:0 0 4px rgba(120,140,160,.55);
-  animation-name:snow-fall,snow-sway;animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite;animation-direction:normal,alternate;
-}
-@keyframes snow-fall{to{transform:translateY(105vh)}}
-@keyframes snow-sway{from{margin-left:-14px}to{margin-left:14px}}
-.snow-toggle{
+/* Switch for the seasonal decoration (kites) */
+.fx-toggle{
   position:fixed;z-index:41;left:16px;bottom:16px;padding:7px 12px;border-radius:999px;
   background:var(--surface);color:var(--text-muted);border:1px solid var(--border);box-shadow:var(--shadow);
   font:500 .76rem/1 var(--font-body);cursor:pointer;
 }
-.snow-toggle:hover{color:var(--text);border-color:var(--border-strong)}
-@media (prefers-reduced-motion:reduce){.snow{display:none}}
+.fx-toggle:hover{color:var(--text);border-color:var(--border-strong)}
 
-/* ---------- Uttarayan (html.uttarayan: 8 - 16 Jan) ---------- */
+/* ---------- Uttarayan (html.uttarayan: 26 Dec - 16 Jan) ---------- */
 html:not(.uttarayan) .utt-only{display:none!important}
 html.uttarayan .logo{position:relative}
 html.uttarayan .logo::after{
@@ -1059,7 +1039,7 @@ html.uttarayan .logo::after{
 .kites{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden;opacity:.82}
 .kite{
   position:absolute;left:0;width:var(--s);height:calc(var(--s) * 1.4);
-  animation-name:kite-drift,none;animation-timing-function:linear;animation-iteration-count:infinite;
+  animation-name:kite-drift;animation-timing-function:linear;animation-iteration-count:infinite;
 }
 .kite i{
   position:absolute;inset:0;display:block;animation:kite-bob 4s ease-in-out infinite;
