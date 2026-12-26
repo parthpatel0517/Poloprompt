@@ -277,6 +277,80 @@ var PROMPT_LIBRARY = [
     prompt: "You are an experienced manager writing a fair, specific performance review. I'll paste rough notes about [EMPLOYEE ROLE]'s performance this review period below. Write a review draft with sections for: key accomplishments (tied to specific outcomes, not general praise), one or two genuine areas for growth (framed constructively, not vague), and 2-3 concrete goals for next period. Do not invent accomplishments or issues not present in my notes, and avoid corporate-review clichés like 'team player' or 'exceeds expectations' without specifics attached. Notes: [PASTE MANAGER NOTES]"
   },
 
+  // ---------- Christmas & New Year ----------
+  {
+    id: "holiday-new-year-wishes-customers",
+    category: "Christmas & New Year",
+    title: "New Year 2027 Wishes for Customers (WhatsApp, Email and SMS)",
+    description: "Warm, short New Year messages for your customers in three lengths, written in your brand's voice instead of the same forwarded greeting everyone sends.",
+    tags: ["new year wishes", "happy new year 2027", "whatsapp message", "customer greeting", "festive message"],
+    prompt: "You are writing New Year 2027 greetings from [BUSINESS NAME], a [WHAT THE BUSINESS DOES] in [CITY OR COUNTRY], to its customers. Brand voice: [VOICE, e.g. 'warm and a little playful']. Write: (1) a WhatsApp message under 60 words, (2) an SMS under 160 characters with no emoji, and (3) a short email with a subject line under 45 characters and a body under 90 words. Each should thank customers for this year in a specific way using only these real details: [1-3 TRUE THINGS FROM THIS YEAR, e.g. 'we opened a second branch', 'we started home delivery']. If I gave no details, keep the thanks general and do not invent milestones, numbers or customer stories. No discount or sales push unless I add one here: [OPTIONAL OFFER AND ITS END DATE]. Avoid clichés like 'new year, new you' and 'cheers to'. Write it in [LANGUAGE, e.g. 'English' or 'Hinglish']. Give one final version of each."
+  },
+  {
+    id: "holiday-year-end-sale-ad",
+    category: "Christmas & New Year",
+    title: "Year-End and New Year Sale Ad for Instagram and WhatsApp",
+    description: "Ad copy for a year-end or New Year sale with a real deadline, honest urgency and a clear offer, sized for an Instagram post, a Story and a WhatsApp broadcast.",
+    tags: ["new year sale", "year end sale", "instagram ad", "whatsapp broadcast", "holiday sale"],
+    prompt: "You are a direct-response copywriter for small businesses. Write ad copy for [BUSINESS NAME]'s [SALE NAME, e.g. 'Year-End Sale']. The offer is exactly: [OFFER, e.g. '20% off all winter jackets'], valid from [START DATE] to [END DATE AND TIME]. Who it's for: [AUDIENCE]. Write: (1) an Instagram feed caption under 125 characters before the 'more' cut-off, followed by 2 short lines with the details and the end date, (2) three Story text overlays of 6 words or fewer each, and (3) a WhatsApp broadcast message under 70 words. Urgency must come only from the real end date: do not invent 'only 3 left', fake countdowns or claims about past sales. Do not exaggerate the discount or add conditions I didn't give. End each with one specific action, e.g. 'Reply YES to reserve'. Add up to 3 relevant hashtags at the end of the Instagram caption only."
+  },
+  {
+    id: "holiday-thank-you-email",
+    category: "Christmas & New Year",
+    title: "Post-Christmas Thank-You Email to Customers",
+    description: "A sincere thank-you email for the week between Christmas and New Year that recaps what customers helped make happen, with no hard sell.",
+    tags: ["thank you email", "customer appreciation", "holiday email", "christmas email", "email marketing"],
+    prompt: "You are an email marketer writing a thank-you email from [SENDER NAME AND ROLE] at [BUSINESS NAME] to customers, sent in the week between Christmas and New Year. Purpose: say thank you, not sell. Include: a subject line under 45 characters that does not say 'Thank you for your support'; a first line that sounds like a real person; a short paragraph naming what customers made possible this year using only these facts: [TRUE FACTS, e.g. 'we shipped to 12 new cities', 'our first pop-up stall']; one line on what is coming in the new year only if I list it here: [OPTIONAL REAL PLANS]; and a warm sign-off from the sender. If a fact or number is missing, write [ADD DETAIL] instead of making one up. Under 140 words, plain text, no exclamation marks in the subject line."
+  },
+  {
+    id: "holiday-year-in-review-post",
+    category: "Christmas & New Year",
+    title: "My 2026 Year-in-Review Post for LinkedIn or an Instagram Carousel",
+    description: "Turns your real wins, lessons and numbers from the year into a year-in-review post that reads like a story, without the humble-brag tone.",
+    tags: ["year in review", "2026 recap", "linkedin post", "instagram carousel", "personal brand"],
+    prompt: "You are a ghostwriter for [YOUR ROLE, e.g. 'a freelance designer' or 'a small bakery owner']. Write my 2026 year-in-review using only what I give you here: wins: [2-4 REAL WINS]; a hard moment or mistake: [ONE REAL STRUGGLE]; lessons: [1-3 LESSONS]; numbers I'm happy to share: [OPTIONAL REAL NUMBERS]. Give two versions. Version A, LinkedIn: a one-line hook that is not 'What a year it has been', then short line-broken paragraphs, under 220 words, ending with a genuine question to readers. Version B, Instagram carousel: 7 slides with a headline of 8 words or fewer and one supporting line each, slide 1 a hook and slide 7 a thank-you, plus a caption under 100 words. Keep it honest and specific; do not add achievements, numbers, clients or feelings I did not mention. No hashtags inside the text; up to 3 at the end."
+  },
+  {
+    id: "holiday-resolution-12-week-plan",
+    category: "Christmas & New Year",
+    title: "Turn a New Year Resolution Into a Realistic 12-Week Plan",
+    description: "Breaks one resolution into a 12-week plan with weekly actions sized to the time you actually have, plus what to do when you miss a week.",
+    tags: ["new year resolution", "goal setting", "12 week plan", "habit plan", "productivity"],
+    prompt: "You are a practical coach. My New Year resolution is: [RESOLUTION, e.g. 'get fit' or 'start a YouTube channel']. My real situation: I have about [TIME, e.g. '3 hours a week'], my budget is [BUDGET OR 'none'], and what stopped me before was [PAST OBSTACLE]. First, rewrite the resolution as one measurable 12-week goal I could realistically reach from where I am now. Then give a table with columns Week, Focus, Actions (no more than 3, each with a time estimate) and Done when. Weeks 1-2 must be easy enough to finish even in a busy week. Add a short 'If you miss a week' rule and a 2-minute weekly check-in question. Do not promise results, quote statistics or recommend paid products. If my goal needs medical, legal or financial advice, say so and keep that part general."
+  },
+  {
+    id: "holiday-new-year-party-plan",
+    category: "Christmas & New Year",
+    title: "New Year's Eve House Party Plan, Menu and Timeline",
+    description: "A complete plan for a New Year's Eve party at home: timeline, menu and shopping list, games and a countdown, all sized to your guest count and budget.",
+    tags: ["new year party", "new years eve", "party planning", "party menu", "house party"],
+    prompt: "You are an event planner who loves small, relaxed house parties. Plan a New Year's Eve party for [NUMBER] guests at my [HOME TYPE, e.g. 'two-bedroom flat'] with a total budget of [BUDGET AND CURRENCY]. Guests: [WHO, e.g. 'college friends, two kids, one vegetarian, one person who doesn't drink']. Give: (1) a timeline from 4 hours before guests arrive to 1 a.m., (2) a menu with 3 snacks, 2 mains and 1 dessert I can mostly prepare ahead, labelled vegetarian or not, (3) a shopping list grouped by shop section with rough quantities, (4) three games that work for this group, and (5) a plan for the midnight countdown. Keep the total within budget and flag anything that may push it over. Ask me to confirm any dietary needs or local rules on fireworks or noise rather than assuming."
+  },
+  {
+    id: "holiday-christmas-family-portrait",
+    category: "Christmas & New Year",
+    title: "AI Prompt for a Cosy Christmas Family Portrait From Your Photo",
+    description: "Restyles your own family photo as a warm Christmas portrait by a decorated tree, keeping every face exactly as it is, for cards and holiday posts.",
+    tags: ["christmas portrait", "family photo", "ai image prompt", "christmas card", "chatgpt image"],
+    prompt: "Using the attached photo, create a cosy Christmas family portrait of the same [NUMBER] people. Identity comes first: keep every person's face, skin tone, hairstyle, age and expression exactly as in the photo, and do not add or remove anyone. Change only the setting and clothes: everyone in [OUTFITS, e.g. 'matching red-and-cream knitted sweaters'], arranged [POSE, e.g. 'sitting close together on a sofa'] beside a decorated Christmas tree with warm fairy lights, a few wrapped gifts and a softly glowing fireplace in the background. Lighting: warm golden light from the tree and fireplace, gentle and flattering, like a real photo taken on a full-frame camera with a 50mm lens. Add soft bokeh from the lights. No text, no logos, no extra people. Aspect ratio [RATIO, e.g. '4:5' for Instagram or '3:2' for a printed card]."
+  },
+  {
+    id: "holiday-new-year-2027-greeting-card",
+    category: "Christmas & New Year",
+    title: "AI Prompt for a Happy New Year 2027 Greeting Card With Correct Text",
+    description: "An image prompt for a New Year 2027 greeting card or poster that spells the text correctly, a common failure in AI image tools.",
+    tags: ["happy new year 2027", "new year card", "ai text in image", "greeting card", "poster prompt"],
+    prompt: "Design a New Year greeting card image. The card shows this text exactly, spelled correctly and nothing else: line 1 'Happy New Year' and line 2 '2027' in large numerals. [OPTIONAL line 3: 'From [NAME OR BUSINESS]', spelled exactly.] Typography: elegant [FONT STYLE, e.g. 'gold serif'] letters, perfectly legible, centered in the upper half, with no extra words, no misspellings and no random letters anywhere else. Scene: [SCENE, e.g. 'a midnight city skyline with gold fireworks bursting over the river'] with confetti and soft bokeh in [COLOR PALETTE, e.g. 'deep navy, gold and champagne']. Leave clear empty space around the text so it stays readable on a phone. Style: [STYLE, e.g. 'premium photographic' or 'flat vector illustration']. Aspect ratio [RATIO, e.g. '9:16' for a WhatsApp status or '1:1' for a post]. If the text cannot be rendered exactly, render the scene without any text so I can add it myself."
+  },
+  {
+    id: "holiday-pet-christmas-portrait",
+    category: "Christmas & New Year",
+    title: "AI Prompt for a Christmas Portrait of Your Pet",
+    description: "Turns a pet photo into a festive portrait in a Santa hat or knitted sweater by the fireplace, keeping your pet's real markings so they're instantly recognisable.",
+    tags: ["pet christmas photo", "santa hat pet", "pet portrait", "ai image prompt", "christmas post"],
+    prompt: "Using the attached photo of my [ANIMAL AND BREED, e.g. 'beagle'], create a festive Christmas portrait of the same pet. Keep their exact markings, fur colour, eye colour, ear shape and face so I recognise them instantly: [DISTINCT MARKINGS, e.g. 'brown patch over the left eye']. Dress them in [FESTIVE OUTFIT, e.g. 'a small red Santa hat with a white pom-pom' or 'a green knitted sweater with a snowflake pattern'], sitting [POSE, e.g. 'on a plaid blanket'] next to a decorated Christmas tree, with a glowing fireplace and fairy-light bokeh behind them. The pet must stay a real animal: natural anatomy, no human hands or clothing that changes their body shape. Lighting: warm and soft, like a real photo on a 50mm lens. No text. Aspect ratio 4:5."
+  },
+
   // ---------- Customer Support ----------
   {
     id: "support-macro-refund",
