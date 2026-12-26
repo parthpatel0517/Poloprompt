@@ -106,6 +106,22 @@
         { action: "The boy cheers and runs through the aisles as staff pile toys into a line of carts behind {N}.",
           setting: "the toy shop aisles", camera: "tracking shot following the boy", sound: "laughter, upbeat music" }
       ]
+    },
+    newyear: {
+      title: "The New Year party", hook: "The New Year party was full. Then {N} arrived.",
+      scenes: [
+        { action: "Minutes before midnight on New Year's Eve, a long queue of disappointed partygoers waits outside a glowing rooftop club. {N} steps out of his car and walks to the front of the line.",
+          setting: "a city rooftop club entrance at night, string lights and a velvet rope", camera: "wide shot, then a tracking shot behind him", sound: "muffled party music, crowd chatter, distant firecrackers" },
+        { action: "A big bouncer steps in front of the rope, arms crossed, and shakes his head.",
+          setting: "the club entrance, velvet rope", camera: "low-angle shot on the bouncer", sound: "music thumping behind the door",
+          line: ["other", "Sir, party full hai. Entry band.", "सर, पार्टी फुल है। एंट्री बंद।", "Sir, the party's full. No more entry."], speakerName: "the bouncer" },
+        { action: "{N} lowers his sunglasses, looks back at the whole waiting crowd, then at the bouncer.",
+          setting: "the club entrance", camera: "slow close-up on his face", sound: "music cuts out, dramatic pause",
+          line: ["char", "Aaj raat sabki entry meri taraf se.", "आज रात सबकी एंट्री मेरी तरफ़ से।", "Tonight, everyone's entry is on me."] },
+        { action: "The rope drops and the cheering crowd floods onto the rooftop. The clock strikes midnight and the sky fills with fireworks as {N} raises a glass, standing in the middle of the party.",
+          setting: "the rooftop dance floor under a sky full of fireworks", camera: "crane shot rising up from the crowd to the fireworks, then back down to him", sound: "countdown cheers, fireworks, party music drops",
+          line: ["char", "Naya saal, naya record.", "नया साल, नया रिकॉर्ड।", "New year, new record."] }
+      ]
     }
   };
 
