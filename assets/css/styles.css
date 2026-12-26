@@ -719,3 +719,84 @@ pre.output-block{
 .tool-row h3 .badge{margin:0 0 0 6px;padding:2px 8px;font-size:.66rem;vertical-align:3px;font-family:var(--font-body);letter-spacing:.02em}
 .prompt-card > .icon{width:34px;height:34px;font-size:1rem;border-radius:10px;margin:0 8px 8px 0;vertical-align:middle}
 .prompt-card > .icon + .badge{vertical-align:middle}
+
+/* ---------- Sheru Bhai page: jungle-and-gold 3D theme ---------- */
+:root.theme-sheru{
+  color-scheme:dark;
+  --bg:#0e1a12;
+  --bg-tint:#122016;
+  --surface:#15241a;
+  --surface-2:#1b2d20;
+  --surface-hover:#1f3324;
+  --header-bg:rgba(14,26,18,.86);
+  --border:#284030;
+  --border-strong:#3a5843;
+  --text:#f5eedb;
+  --text-muted:#b9b296;
+  --brand:#f0b429;
+  --brand-hover:#ffc94d;
+  --brand-dark:#ffd77a;
+  --brand-light:rgba(240,180,41,.13);
+  --brand-ink:#241700;
+  --accent:#f0b429;
+  --accent-light:rgba(240,180,41,.13);
+  --accent-ink:#ffd77a;
+  --link:#f5c451;
+  --link-hover:#ffe08a;
+  --success:#5fd39a;
+  --success-bg:rgba(95,211,154,.13);
+  --warning:#f5a43a;
+  --danger:#ff7b70;
+  --input-bg:#0b150e;
+  --code-bg:#08110b;
+  --code-text:#efe9d6;
+  --code-border:#223828;
+  --footer-bg:#08110b;
+  --footer-border:#1d2f22;
+  --shadow:0 1px 0 rgba(255,255,255,.03) inset,0 10px 26px -14px rgba(0,0,0,.7);
+  --shadow-lift:0 1px 0 rgba(255,255,255,.04) inset,0 24px 44px -20px rgba(0,0,0,.8);
+}
+.theme-sheru body{
+  background:
+    radial-gradient(900px 520px at 78% -6%,rgba(240,180,41,.16),transparent 70%),
+    radial-gradient(700px 600px at -10% 30%,rgba(46,125,72,.25),transparent 70%),
+    var(--bg);
+  background-repeat:no-repeat;
+}
+.theme-sheru .theme-toggle{display:none}
+.theme-sheru .btn-primary{box-shadow:0 8px 24px -10px rgba(240,180,41,.7)}
+.theme-sheru .footer-newsletter{background:#1f3a27}
+.theme-sheru .prose h2{color:var(--brand-dark)}
+
+.sheru-hero{padding:28px 0 40px;overflow:hidden}
+.sheru-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.sheru-hero h1{font-size:clamp(2rem,4.6vw,3.3rem);letter-spacing:-.035em;line-height:1.05;margin-top:6px}
+.sheru-hero .lead{color:var(--text-muted);font-size:1.07rem;max-width:560px}
+.sheru-hero .eyebrow{color:var(--hot)}
+.sheru-stage{position:relative;height:440px;perspective:1000px;display:flex;align-items:center;justify-content:center}
+.sheru-float{transform-style:preserve-3d;animation:sheru-bob 6s ease-in-out infinite}
+.lion3d{
+  --rx:0deg;--ry:0deg;
+  position:relative;width:300px;height:380px;transform-style:preserve-3d;
+  transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out;
+}
+.lion3d > svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(var(--z));filter:drop-shadow(0 6px 8px rgba(0,0,0,.28))}
+.lion3d > svg:first-child{filter:none}
+.sheru-coin{
+  position:absolute;left:var(--x);top:var(--y);width:46px;height:46px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.3rem;color:#6b4300;
+  background:radial-gradient(circle at 35% 30%,#fff1b8,#f0b429 45%,#a86e0a);
+  box-shadow:inset 0 0 0 3px rgba(122,78,0,.45),0 10px 18px -8px rgba(0,0,0,.6);
+  transform:translateZ(var(--cz));animation:sheru-coin 5s ease-in-out infinite;animation-delay:calc(var(--d) * -1);
+}
+.sheru-floor{position:absolute;bottom:4px;left:50%;width:260px;height:34px;margin-left:-130px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.55),transparent 70%);animation:sheru-shadow 6s ease-in-out infinite}
+@keyframes sheru-bob{0%,100%{transform:translateY(0) rotateY(-6deg)}50%{transform:translateY(-14px) rotateY(6deg)}}
+@keyframes sheru-coin{0%{transform:translateZ(var(--cz)) translateY(0) rotateY(0)}50%{transform:translateZ(var(--cz)) translateY(-18px) rotateY(180deg)}100%{transform:translateZ(var(--cz)) translateY(0) rotateY(360deg)}}
+@keyframes sheru-shadow{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(.86);opacity:.6}}
+@media (max-width:900px){
+  .sheru-hero-grid{grid-template-columns:1fr;gap:8px}
+  .sheru-stage{order:-1;height:330px}
+  .lion3d{transform:scale(.78) rotateX(var(--rx)) rotateY(var(--ry))}
+  .sheru-floor{bottom:0;width:200px;margin-left:-100px}
+  .sheru-coin{width:36px;height:36px;font-size:1rem;left:calc(var(--x) * .8 + 6%)}
+}
