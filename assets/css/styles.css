@@ -907,3 +907,110 @@ html.fx .hero-visual .demo-card{animation:fx-card-bob 7s ease-in-out infinite}
 @keyframes fx-orb{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
 @media (max-width:960px){.hero-visual{margin-top:34px}.scene3d{inset:-20px -6px}.ring3d{width:110px;height:110px;right:-10px}.cube{left:6px;top:-14px}.orb-a{left:auto;right:16%;top:-34px;width:36px;height:36px}}
 @media (prefers-reduced-motion:reduce){.hero-visual .demo-card{transform:none}}
+
+/* ---------- Homepage: Sheru Bhai 3D reel ---------- */
+.reel-section{background:linear-gradient(180deg,#0e1a12,#132418);color:#f5eedb;position:relative;overflow:hidden}
+.reel-section::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 75% 30%,rgba(240,180,41,.18),transparent 70%);pointer-events:none}
+.reel-grid{display:grid;grid-template-columns:1fr 360px;gap:56px;align-items:center;position:relative}
+.reel-copy h2{color:#fff;font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.035em}
+.reel-copy .eyebrow{color:#ff8a5c}
+.reel-copy .muted{color:#c9c2a8;font-size:1.05rem}
+.reel-points{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.reel-points li{padding-left:30px;position:relative;color:#efe8d2}
+.reel-points li::before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:#f0b429;color:#241700;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.reel-section .btn-primary{background:#f0b429;color:#241700;box-shadow:0 4px 0 #9a6a00,0 14px 26px -12px rgba(240,180,41,.8)}
+.reel-section .btn-primary:hover{background:#ffc94d;color:#241700}
+.reel-wrap{margin:0;text-align:center}
+.reel-wrap figcaption{font-size:.8rem;color:#a9a288;margin-top:14px}
+@media (max-width:900px){.reel-grid{grid-template-columns:1fr;gap:34px}.reel-wrap{order:-1}}
+
+.reel{
+  position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:9/16;border-radius:30px;overflow:hidden;
+  background:#14060a;border:6px solid #050505;box-shadow:0 0 0 2px #2a2a2a,0 40px 80px -30px rgba(0,0,0,.9),0 0 80px -20px rgba(240,180,41,.35);
+  perspective:900px;isolation:isolate;text-align:left;
+}
+.reel-bg{position:absolute;inset:0;width:100%;height:100%}
+.reel-spot{transform-origin:50% 0;animation:reel-spot 5s ease-in-out infinite}
+@keyframes reel-spot{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+
+.reel-progress{position:absolute;top:12px;left:14px;right:14px;display:flex;gap:4px;z-index:5}
+.reel-progress i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden;position:relative}
+.reel-progress i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.reel[data-scene="1"] .reel-progress i:nth-child(1)::after,
+.reel[data-scene="2"] .reel-progress i:nth-child(2)::after,
+.reel[data-scene="3"] .reel-progress i:nth-child(3)::after,
+.reel[data-scene="4"] .reel-progress i:nth-child(4)::after{animation:reel-bar 3.5s linear forwards}
+.reel[data-scene="2"] .reel-progress i:nth-child(-n+1)::after,
+.reel[data-scene="3"] .reel-progress i:nth-child(-n+2)::after,
+.reel[data-scene="4"] .reel-progress i:nth-child(-n+3)::after,
+.reel.is-still .reel-progress i::after{transform:scaleX(1)}
+@keyframes reel-bar{to{transform:scaleX(1)}}
+.reel-badge{position:absolute;top:26px;right:14px;z-index:5;font:800 .7rem/1 var(--font-body);letter-spacing:.06em;color:#241700;background:#f0b429;padding:4px 7px;border-radius:6px}
+
+/* The lion: walk-in, turn toward the rival, raise the paddle, lower the shades */
+.reel-actor{position:absolute;left:50%;bottom:20%;width:300px;height:380px;margin-left:-150px;transform-style:preserve-3d;scale:.84;transform-origin:50% 100%}
+.reel[data-scene="1"] .reel-actor{animation:reel-walk 1.8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes reel-walk{
+  0%{transform:translateX(-150%) rotateY(40deg)}
+  25%{transform:translateX(-100%) translateY(-10px) rotateY(34deg)}
+  45%{transform:translateX(-55%) rotateY(26deg)}
+  65%{transform:translateX(-18%) translateY(-10px) rotateY(14deg)}
+  100%{transform:translateX(0) rotateY(0)}
+}
+.reel-turn{transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,.8,.2,1);animation:reel-breathe 3s ease-in-out infinite}
+.reel[data-scene="2"] .reel-turn{transform:rotateY(-24deg) rotateX(4deg)}
+.reel[data-scene="3"] .reel-turn{transform:rotateY(10deg) rotateX(-4deg) translateZ(20px)}
+.reel[data-scene="4"] .reel-turn{transform:rotateY(0) translateZ(40px) scale(1.06)}
+@keyframes reel-breathe{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.reel .lion3d{--rx:0deg;--ry:0deg}
+.reel .lion3d > .rl-shades{transition:transform .7s cubic-bezier(.5,0,.2,1)}
+.reel[data-scene="4"] .lion3d > .rl-shades{transform:translateZ(var(--z)) translateY(30px)}
+.reel .lion3d > .rl-paddle{opacity:0;transform:translateZ(var(--z)) translateY(90px) rotate(10deg);transition:transform .6s cubic-bezier(.3,1.4,.4,1),opacity .3s}
+.reel[data-scene="3"] .lion3d > .rl-paddle,.reel[data-scene="4"] .lion3d > .rl-paddle{opacity:1;transform:translateZ(var(--z)) translate(-22px,0) rotate(0)}
+.reel-shadow{position:absolute;left:50%;bottom:-6px;width:240px;height:30px;margin-left:-120px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.7),transparent 70%);transform:rotateX(70deg)}
+
+.reel-rival{
+  position:absolute;z-index:4;left:14px;top:20%;padding:9px 14px;border-radius:16px 16px 16px 4px;
+  background:#fff;color:#1b1a16;font:800 1rem/1.2 var(--font-head);box-shadow:0 10px 20px -8px rgba(0,0,0,.6);
+  opacity:0;transform:scale(.4) translateY(20px);transform-origin:0 100%;transition:transform .45s cubic-bezier(.3,1.5,.4,1),opacity .25s;
+}
+.reel-rival span{font-size:1.3rem;vertical-align:-2px}
+.reel[data-scene="2"] .reel-rival{opacity:1;transform:none}
+
+.reel-rain{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;transition:opacity .3s}
+.reel[data-scene="3"] .reel-rain,.reel[data-scene="4"] .reel-rain{opacity:1}
+.reel-rain i{
+  position:absolute;top:-40px;left:var(--x);width:22px;height:22px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff1b8,#f0b429 45%,#a86e0a);box-shadow:inset 0 0 0 2px rgba(122,78,0,.5);
+  animation:reel-fall var(--t) linear infinite;animation-delay:calc(var(--d) * -1);
+}
+@keyframes reel-fall{from{transform:translateY(0) rotateY(0) rotateZ(0)}to{transform:translateY(640px) rotateY(720deg) rotateZ(90deg)}}
+.reel-flash{position:absolute;inset:0;z-index:6;background:#fff;opacity:0;pointer-events:none}
+.reel[data-scene="3"] .reel-flash{animation:reel-flash .5s ease-out}
+@keyframes reel-flash{0%{opacity:.75}100%{opacity:0}}
+.reel-sold{
+  position:absolute;z-index:4;right:16px;top:18%;padding:6px 14px;border:4px solid #f0b429;border-radius:10px;
+  color:#f0b429;font:900 1.7rem/1 var(--font-head);letter-spacing:.04em;background:rgba(20,6,10,.55);
+  opacity:0;transform:scale(2.6) rotate(-14deg);
+}
+.reel[data-scene="4"] .reel-sold{animation:reel-stamp .5s cubic-bezier(.3,1.4,.4,1) .5s forwards}
+.reel.is-still .reel-sold{opacity:1;transform:rotate(-14deg)}
+@keyframes reel-stamp{to{opacity:1;transform:scale(1) rotate(-14deg)}}
+
+.reel-sub{
+  position:absolute;z-index:5;left:12px;right:12px;bottom:14px;padding:12px 14px;border-radius:16px;
+  background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.7));-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  color:#fff;display:flex;flex-direction:column;gap:2px;
+}
+.reel-sub.swap{animation:reel-sub .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes reel-sub{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.reel-who{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#f5c451}
+.reel-line{font:800 1.12rem/1.25 var(--font-head);text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.reel-mean{font-size:.78rem;color:rgba(255,255,255,.72)}
+.reel-toggle{
+  position:absolute;z-index:7;right:14px;top:50px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.35);
+  background:rgba(0,0,0,.45);color:#fff;font-size:.72rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+.reel-toggle:hover{background:rgba(0,0,0,.7)}
+.reel.is-paused *,.reel.is-paused *::before,.reel.is-paused *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.reel-rain{display:none}}
