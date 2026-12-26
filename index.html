@@ -29,12 +29,12 @@
 <meta name="twitter:description" content="Copy free, ready-made ChatGPT prompts for marketing, e-commerce, SEO and social media, or build a custom AI prompt in seconds. Works with Claude and Gemini too.">
 <meta name="twitter:image" content="https://poloprompt.com/assets/img/og-image.png">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-<link rel="stylesheet" href="assets/css/styles.css?v=20261226b">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261226d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
-<meta name="theme-color" content="#0a0c16">
-<script>try{if(localStorage.getItem("pp-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap">
+<meta name="theme-color" content="#faf8f3">
+<script>try{if(localStorage.getItem("pp-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1719849376462270" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
@@ -93,81 +93,173 @@
 </header>
 
 <main>
-  <section class="hero">
-    <div class="container">
-      <span class="badge">100% Free · No Sign-up · Runs In Your Browser</span>
-      <h1>The Free Library for AI Prompts.</h1>
-      <p class="lead">Search a growing library of ready-made prompts for marketing, e-commerce, SEO, social, and more — or build a fully custom one with our interactive generators. Copy and paste into ChatGPT, Claude, or Gemini.</p>
-      <div class="library-search" style="margin-top:28px">
-        <input type="text" id="home-search" placeholder="Search prompts, e.g. &quot;cold email&quot;, &quot;Amazon listing&quot;, &quot;LinkedIn post&quot;...">
+  <section class="hero hero-home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="badge">Free · No sign-up · Runs in your browser</span>
+        <h1>Better AI prompts, <em>ready to copy.</em></h1>
+        <p class="lead">Search ready-made prompts for marketing, e-commerce, SEO and social media, or answer a few questions and build your own. Paste the result into ChatGPT, Claude or Gemini.</p>
+        <div class="library-search">
+          <input type="text" id="home-search" aria-label="Search prompts" placeholder="Search prompts, e.g. &quot;cold email&quot;, &quot;Amazon listing&quot;...">
+        </div>
+        <div class="form-actions">
+          <a href="/library" class="btn btn-primary">Browse the Prompt Library</a>
+          <a href="#tools" class="btn btn-secondary">See all free tools</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong data-lib-count="prompts">81</strong>ready prompts</li>
+          <li><strong>11</strong>free tools</li>
+          <li><strong>0</strong>sign-ups needed</li>
+        </ul>
+        <a class="trend-banner" href="/tools/sheru-bhai-ai-video-prompt-generator">
+          <span class="trend-banner-tag">🔥 Trending</span>
+          <span>Make your own <strong>Sheru Bhai</strong> AI video, clip by clip</span>
+          <span class="trend-banner-arrow" aria-hidden="true">→</span>
+        </a>
       </div>
-      <div class="form-actions" style="justify-content:center">
-        <a href="/library" class="btn btn-primary">Browse the Full Library</a>
-        <a href="/tools/marketing-ad-prompt-builder" class="btn btn-secondary">Build a Custom Prompt</a>
-      </div>
-      <a class="trend-banner" href="/tools/sheru-bhai-ai-video-prompt-generator">
-        <span class="trend-banner-tag">🔥 Trending</span>
-        <span>Make your own <strong>Sheru Bhai</strong> AI video: free prompts for every clip, in Hindi or English</span>
-        <span class="trend-banner-arrow" aria-hidden="true">→</span>
-      </a>
+
+      <figure class="demo-card" style="margin:0">
+        <p class="demo-label"><span>Your rough prompt</span><span class="demo-score">13/100</span></p>
+        <p class="demo-before">write instagram caption for my cafe new cold coffee</p>
+        <ul class="demo-checks" aria-label="What the optimizer checked">
+          <li class="ok">✓ Task</li><li>✗ Role</li><li>✗ Context</li><li>✗ Format</li><li>✗ Length</li><li>✗ Tone</li><li>✗ Rules</li>
+        </ul>
+        <p class="demo-label"><span>Rewritten by the optimizer</span></p>
+<pre class="demo-after"><b>You are a social media copywriter.</b>
+
+<b>TASK:</b>
+Write instagram caption for my cafe new cold coffee.
+
+<b>CONTEXT:</b>
+- Who this is for: [AUDIENCE]
+- Background the answer depends on: [KEY FACTS]
+
+<b>OUTPUT:</b>
+- Length: [LENGTH, e.g. under 200 words]
+- Tone: [TONE, e.g. friendly and direct]
+
+<b>RULES:</b>
+- Use only the facts I give you...</pre>
+        <figcaption class="demo-foot">
+          <span class="muted">Real output from our Prompt Optimizer.</span>
+          <a href="/tools/prompt-optimizer">Try it on your prompt →</a>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <section id="new-tools" class="new-tools">
+  <section id="tools" class="section-tint">
     <div class="container">
       <div class="section-head">
-        <h2>New Free Tools</h2>
-        <p>Our latest tools, each built to fix one problem people hit with AI. All free, with no sign-up.</p>
+        <span class="eyebrow">Free tools</span>
+        <h2>Pick the job you're doing</h2>
+        <p>Each tool asks a few questions and builds a prompt for that one job, with the platform's limits and rules already written in.</p>
       </div>
-      <div class="grid grid-4">
-        <a class="card new-tool-card is-trending" href="/tools/sheru-bhai-ai-video-prompt-generator">
-          <div class="icon">🦁</div>
-          <span class="badge badge-hot">Trending</span>
-          <h3>Sheru Bhai AI Video Prompts</h3>
-          <p>Make your own lion-boss Reel. You get a character image prompt, a prompt for every clip with Hindi or English dialogue, and a caption.</p>
-          <span class="new-tool-cta">Make a video prompt →</span>
-        </a>
-        <a class="card new-tool-card" href="/tools/character-limit-checker">
-          <div class="icon">📏</div>
-          <span class="badge">New</span>
-          <h3>Character Limit Checker</h3>
-          <p>Paste AI-written headlines, Etsy tags, captions or an SMS. See what's too long, and whether the AI's own counts were right.</p>
-          <span class="new-tool-cta">Check your text →</span>
-        </a>
-        <a class="card new-tool-card" href="/tools/image-prompt-converter">
-          <div class="icon">🔁</div>
-          <span class="badge">New</span>
-          <h3>Image Prompt Converter</h3>
-          <p>Found a prompt written for another image tool? Rewrite it for ChatGPT, Gemini, Midjourney, Flux or Stable Diffusion.</p>
-          <span class="new-tool-cta">Convert a prompt →</span>
-        </a>
-        <a class="card new-tool-card" href="/tools/prompt-optimizer">
-          <div class="icon">✨</div>
-          <span class="badge">New</span>
-          <h3>AI Prompt Optimizer</h3>
-          <p>Paste any rough prompt, text or image. See what it's missing and copy a structured rewrite.</p>
-          <span class="new-tool-cta">Improve a prompt →</span>
-        </a>
+      <div class="tool-group">
+        <h3 class="tool-group-title">Fix and check your prompts</h3>
+        <div class="grid grid-2">
+          <a class="card tool-row" href="/tools/prompt-optimizer">
+            <div class="icon" aria-hidden="true">✨</div>
+            <div><h3>AI Prompt Optimizer <span class="badge badge-new">New</span></h3><p>Paste a rough prompt, text or image. See what it is missing and copy a structured rewrite.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/character-limit-checker">
+            <div class="icon" aria-hidden="true">📏</div>
+            <div><h3>Character Limit Checker <span class="badge badge-new">New</span></h3><p>Check AI-written headlines, Etsy tags, captions and SMS against each platform's real limits.</p></div>
+          </a>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section id="image-trends">
-    <div class="container">
-      <div class="section-head">
-        <h2>Trending Image Styles</h2>
-        <p>Turn your own photo into the look everyone is posting. Here are six of the current favourites — the full set, with every prompt, lives in the Image Library.</p>
+      <div class="tool-group">
+        <h3 class="tool-group-title">Marketing and content</h3>
+        <div class="grid grid-2">
+          <a class="card tool-row" href="/tools/marketing-ad-prompt-builder">
+            <div class="icon" aria-hidden="true">📣</div>
+            <div><h3>Marketing &amp; Ad Copy Prompt Builder</h3><p>Ad-copy prompts for Meta, Google, YouTube and Reels, sized to each platform's limits.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/ecommerce-product-description-generator">
+            <div class="icon" aria-hidden="true">🛒</div>
+            <div><h3>Product Description Maker</h3><p>Listing prompts for Amazon, Shopify, Etsy and Meesho that don't invent product facts.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/seo-content-outline-generator">
+            <div class="icon" aria-hidden="true">📝</div>
+            <div><h3>SEO &amp; Content Outline Generator</h3><p>Article outline prompts with headings, search intent and word-count targets.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/social-caption-generator">
+            <div class="icon" aria-hidden="true">📱</div>
+            <div><h3>Social Caption &amp; Hook Generator</h3><p>Hook and caption prompts for Reels, Shorts, TikTok and LinkedIn.</p></div>
+          </a>
+        </div>
       </div>
-      <div class="grid grid-3" id="image-trends-grid" data-teaser="6"><!--PRERENDER:image-trends-grid--><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-90s-film.webp" alt="90's Film Photo style illustration" width="800" height="600" loading="lazy"></div><h3>90's Film Photo</h3><p class="image-trend-snippet">Grainy disposable-camera colors, soft flash, and that faded photo-lab look everyone's nostalgic for.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Film Grain</span><span class="badge">Nostalgic</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-y2k-digital.webp" alt="Y2K Digital Aesthetic style illustration" width="800" height="600" loading="lazy"></div><h3>Y2K Digital Aesthetic</h3><p class="image-trend-snippet">Early-2000s digicam flash, chunky glossy UI chrome, and butterfly-clip sparkle energy.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Y2K</span><span class="badge">Flash Photography</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-ghibli-anime.webp" alt="Studio Ghibli Anime style illustration" width="800" height="600" loading="lazy"></div><h3>Studio Ghibli Anime</h3><p class="image-trend-snippet">Hand-painted backgrounds, soft lighting, and warm watercolor skies in the Ghibli style.</p><div class="image-trend-tags"><span class="badge">Anime</span><span class="badge">Illustration</span><span class="badge">Fantasy</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-cyberpunk-neon.webp" alt="Cyberpunk Neon style illustration" width="800" height="600" loading="lazy"></div><h3>Cyberpunk Neon</h3><p class="image-trend-snippet">Rain-slicked streets, magenta and cyan neon glow, futuristic city-at-night energy.</p><div class="image-trend-tags"><span class="badge">Cyberpunk</span><span class="badge">Neon</span><span class="badge">Cinematic</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-vintage-polaroid.webp" alt="Vintage Polaroid style illustration" width="800" height="600" loading="lazy"></div><h3>Vintage Polaroid</h3><p class="image-trend-snippet">Instant-film white border, soft contrast, and a warm nostalgic color cast.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Nostalgic</span><span class="badge">Film Grain</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-renaissance-painting.webp" alt="Renaissance Oil Painting style illustration" width="800" height="600" loading="lazy"></div><h3>Renaissance Oil Painting</h3><p class="image-trend-snippet">Rich chiaroscuro lighting and classical brushwork, like a portrait hanging in a museum.</p><div class="image-trend-tags"><span class="badge">Painting</span><span class="badge">Classical</span><span class="badge">Fine Art</span><span class="badge">Portrait</span></div></a><!--/PRERENDER:image-trends-grid--></div>
-      <p class="text-center" style="margin-top:24px"><a href="/image-library">See all image prompts →</a> &nbsp;·&nbsp; <a href="/tools/ai-image-prompt-generator">Build your own image prompt →</a></p>
+      <div class="tool-group">
+        <h3 class="tool-group-title">Images and video</h3>
+        <div class="grid grid-3">
+          <a class="card tool-row" href="/tools/sheru-bhai-ai-video-prompt-generator">
+            <div class="icon" aria-hidden="true">🦁</div>
+            <div><h3>Sheru Bhai AI Video Prompts <span class="badge badge-hot">Trending</span></h3><p>A character prompt, a prompt for every clip with Hindi or English dialogue, and a caption.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/ai-image-prompt-generator">
+            <div class="icon" aria-hidden="true">🎨</div>
+            <div><h3>AI Image Prompt Generator</h3><p>Pick a style, light and shot. Get a prompt for ChatGPT, Gemini, Midjourney or Flux.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/image-prompt-converter">
+            <div class="icon" aria-hidden="true">🔁</div>
+            <div><h3>Image Prompt Converter <span class="badge badge-new">New</span></h3><p>Rewrite a prompt made for one image tool so it works in another.</p></div>
+          </a>
+        </div>
+      </div>
+      <div class="tool-group">
+        <h3 class="tool-group-title">Workflows and automation</h3>
+        <div class="grid grid-2">
+          <a class="card tool-row" href="/tools/ai-automation-idea-finder">
+            <div class="icon" aria-hidden="true">⚙️</div>
+            <div><h3>AI Automation Idea Finder</h3><p>Pick your industry and goal to get three automation ideas with trigger and action steps.</p></div>
+          </a>
+          <a class="card tool-row" href="/tools/workflow-step-planner">
+            <div class="icon" aria-hidden="true">🔗</div>
+            <div><h3>Zapier / Make Workflow Planner</h3><p>Lay out a workflow step by step and export a numbered plan.</p></div>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="container">
       <div class="section-head">
-        <h2>Browse by Category</h2>
-        <p>Jump straight to the type of prompt you need.</p>
+        <span class="eyebrow">How it works</span>
+        <h2>From a blank box to a useful answer</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Find or build a prompt</h3><p>Search the library, or answer a few questions in a tool. Nothing to install and no account.</p></li>
+        <li><h3>Fill in your details</h3><p>Swap the [BRACKETS] for your product, audience and facts. The prompts tell the AI not to make anything up.</p></li>
+        <li><h3>Paste it into your AI</h3><p>Works in ChatGPT, Claude, Gemini or any chat assistant. Then check lengths with the Character Limit Checker.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="image-trends" class="section-tint">
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow">Image Library</span>
+          <h2>Trending image styles</h2>
+          <p>Turn your own photo into the look everyone is posting.</p>
+        </div>
+        <a href="/image-library">See all image prompts →</a>
+      </div>
+      <div class="grid grid-3" id="image-trends-grid" data-teaser="6"><!--PRERENDER:image-trends-grid--><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-90s-film.webp" alt="90's Film Photo style illustration" width="800" height="600" loading="lazy"></div><h3>90's Film Photo</h3><p class="image-trend-snippet">Grainy disposable-camera colors, soft flash, and that faded photo-lab look everyone's nostalgic for.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Film Grain</span><span class="badge">Nostalgic</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-y2k-digital.webp" alt="Y2K Digital Aesthetic style illustration" width="800" height="600" loading="lazy"></div><h3>Y2K Digital Aesthetic</h3><p class="image-trend-snippet">Early-2000s digicam flash, chunky glossy UI chrome, and butterfly-clip sparkle energy.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Y2K</span><span class="badge">Flash Photography</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-ghibli-anime.webp" alt="Studio Ghibli Anime style illustration" width="800" height="600" loading="lazy"></div><h3>Studio Ghibli Anime</h3><p class="image-trend-snippet">Hand-painted backgrounds, soft lighting, and warm watercolor skies in the Ghibli style.</p><div class="image-trend-tags"><span class="badge">Anime</span><span class="badge">Illustration</span><span class="badge">Fantasy</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-cyberpunk-neon.webp" alt="Cyberpunk Neon style illustration" width="800" height="600" loading="lazy"></div><h3>Cyberpunk Neon</h3><p class="image-trend-snippet">Rain-slicked streets, magenta and cyan neon glow, futuristic city-at-night energy.</p><div class="image-trend-tags"><span class="badge">Cyberpunk</span><span class="badge">Neon</span><span class="badge">Cinematic</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-vintage-polaroid.webp" alt="Vintage Polaroid style illustration" width="800" height="600" loading="lazy"></div><h3>Vintage Polaroid</h3><p class="image-trend-snippet">Instant-film white border, soft contrast, and a warm nostalgic color cast.</p><div class="image-trend-tags"><span class="badge">Retro</span><span class="badge">Nostalgic</span><span class="badge">Film Grain</span><span class="badge">Portrait</span></div></a><a class="card image-trend-card" href="/image-library"><div class="image-trend-thumb"><span class="image-trend-badge">Image Trend</span><img src="/assets/img/trends/trend-renaissance-painting.webp" alt="Renaissance Oil Painting style illustration" width="800" height="600" loading="lazy"></div><h3>Renaissance Oil Painting</h3><p class="image-trend-snippet">Rich chiaroscuro lighting and classical brushwork, like a portrait hanging in a museum.</p><div class="image-trend-tags"><span class="badge">Painting</span><span class="badge">Classical</span><span class="badge">Fine Art</span><span class="badge">Portrait</span></div></a><!--/PRERENDER:image-trends-grid--></div>
+      <p class="text-center" style="margin-top:24px"><a href="/tools/ai-image-prompt-generator">Or build your own image prompt →</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow">Prompt Library</span>
+          <h2>Browse by category</h2>
+          <p>Jump straight to the type of prompt you need.</p>
+        </div>
+        <a href="/library">All <span data-lib-count="categories">9</span> categories and <span data-lib-count="prompts">81</span> prompts →</a>
       </div>
       <div class="grid grid-3">
         <a class="card" href="/library?category=Marketing%20%26%20Ads"><div class="icon">📣</div><h3>Marketing &amp; Ads</h3><p>Ad copy, cold email, landing pages, and positioning prompts.</p></a>
@@ -177,36 +269,24 @@
         <a class="card" href="/library?category=Email%20Marketing"><div class="icon">✉️</div><h3>Email Marketing</h3><p>Welcome sequences, win-back emails, and product announcements.</p></a>
         <a class="card" href="/library?category=Automation%20%26%20Workflow"><div class="icon">⚙️</div><h3>Automation &amp; Workflow</h3><p>Lead routing, onboarding, and reporting automation blueprints.</p></a>
       </div>
-      <p class="text-center" style="margin-top:24px"><a href="/library">See all <span data-lib-count="categories">9</span> categories and <span data-lib-count="prompts">81</span> prompts →</a></p>
     </div>
   </section>
 
-  <section>
+  <section class="section-tint">
     <div class="container">
       <div class="tool-layout split-even">
         <div>
-          <h2>Chain Prompts Into a Full Workflow — No Code</h2>
-          <p class="muted">Most tasks aren't one prompt. Our free Workflow Step Planner lets you lay out a whole sequence — trigger, action, filter — and export it as a clean numbered plan you can hand to Zapier, Make.com, or an AI assistant.</p>
+          <span class="eyebrow">Workflow Planner</span>
+          <h2>Chain prompts into a full workflow, no code</h2>
+          <p class="muted">Most tasks aren't one prompt. The Workflow Step Planner lets you lay out a whole sequence of trigger, action and filter steps, and export it as a numbered plan you can hand to Zapier, Make.com or an AI assistant.</p>
           <a href="/tools/workflow-step-planner" class="btn btn-primary" style="margin-top:8px">Try the Workflow Planner</a>
         </div>
-        <div class="tool-panel" aria-hidden="true">
-          <div class="checkbox-item" style="margin-bottom:14px">
-            <span class="badge">1</span>
-            <strong style="flex:1">Typeform</strong>
-            <span class="badge">TRIGGER</span>
-          </div>
-          <div style="text-align:center;color:var(--text-muted);margin:-6px 0 8px">↓</div>
-          <div class="checkbox-item" style="margin-bottom:14px">
-            <span class="badge">2</span>
-            <strong style="flex:1">Google Sheets</strong>
-            <span class="badge">ACTION</span>
-          </div>
-          <div style="text-align:center;color:var(--text-muted);margin:-6px 0 8px">↓</div>
-          <div class="checkbox-item">
-            <span class="badge">3</span>
-            <strong style="flex:1">Slack</strong>
-            <span class="badge">ACTION</span>
-          </div>
+        <div class="tool-panel workflow-demo" aria-hidden="true">
+          <div class="checkbox-item"><span class="badge">1</span><strong style="flex:1">Typeform</strong><span class="badge">TRIGGER</span></div>
+          <div style="text-align:center;color:var(--text-muted);margin:6px 0">↓</div>
+          <div class="checkbox-item"><span class="badge">2</span><strong style="flex:1">Google Sheets</strong><span class="badge">ACTION</span></div>
+          <div style="text-align:center;color:var(--text-muted);margin:6px 0">↓</div>
+          <div class="checkbox-item"><span class="badge">3</span><strong style="flex:1">Slack</strong><span class="badge">ACTION</span></div>
         </div>
       </div>
     </div>
@@ -214,85 +294,29 @@
 
   <section>
     <div class="container">
-      <div class="section-head">
-        <h2>Works With Whichever AI Assistant You Already Use</h2>
-        <p>Every prompt generated on PoloPrompt is plain text — paste it into any of these, no integration or API key needed.</p>
+      <div class="section-head" style="margin-bottom:24px">
+        <h2>Works with the AI you already use</h2>
+        <p>Every prompt is plain text. Paste it in, with no integration or API key.</p>
       </div>
-      <div class="grid grid-3">
-        <div class="card text-center">
-          <div class="assistant-icon assistant-icon--violet">
+      <div class="assistant-strip">
+        <div class="assistant-chip"><div class="assistant-icon assistant-icon--violet">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 2.5 4 6.2v6.1c0 5.1 3.4 8.6 8 9.2 4.6-.6 8-4.1 8-9.2V6.2L12 2.5Z"/>
               <path d="M9 12.3l2.1 2.1 4-4.3" stroke-width="2"/>
             </svg>
-          </div>
-          <h3>ChatGPT</h3><p class="muted">OpenAI</p>
-        </div>
-        <div class="card text-center">
-          <div class="assistant-icon assistant-icon--amber">
+          </div><span>ChatGPT<small>OpenAI</small></span></div>
+        <div class="assistant-chip"><div class="assistant-icon assistant-icon--amber">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M4 5.5h16v10a2 2 0 0 1-2 2H9l-4 3.5v-3.5H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z" transform="translate(1 0)"/>
               <path d="M8 10h8M8 13.2h5" stroke-width="1.6"/>
             </svg>
-          </div>
-          <h3>Claude</h3><p class="muted">Anthropic</p>
-        </div>
-        <div class="card text-center">
-          <div class="assistant-icon assistant-icon--teal">
+          </div><span>Claude<small>Anthropic</small></span></div>
+        <div class="assistant-chip"><div class="assistant-icon assistant-icon--teal">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 3v3.2M12 17.8V21M3 12h3.2M17.8 12H21" stroke-width="2.2"/>
               <circle cx="12" cy="12" r="4.2"/>
             </svg>
-          </div>
-          <h3>Gemini</h3><p class="muted">Google</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="tools">
-    <div class="container">
-      <div class="section-head">
-        <h2>Need Something More Specific? Build a Custom Prompt</h2>
-        <p>Our interactive generators ask a few questions and assemble a fully tailored prompt — with role-priming, worked examples, and anti-cliché constraints built in.</p>
-      </div>
-      <div class="grid grid-3">
-        <a class="card card-featured" href="/tools/ai-image-prompt-generator">
-          <div class="icon">🎨</div>
-          <div>
-          <h3>AI Image Prompt Generator</h3>
-          <p>Pick a style, lighting and shot and get a detailed image prompt formatted for ChatGPT, Gemini, Midjourney or Stable Diffusion. Includes a Surprise Me button.</p></div>
-        </a>
-        <a class="card" href="/tools/marketing-ad-prompt-builder">
-          <div class="icon">📣</div>
-          <h3>Marketing &amp; Ad Copy Prompt Builder</h3>
-          <p>Turn a product blurb into a structured AIDA/PAS ad-copy prompt for Meta, Google, or YouTube.</p>
-        </a>
-        <a class="card" href="/tools/ecommerce-product-description-generator">
-          <div class="icon">🛒</div>
-          <h3>E-commerce Product Description Maker</h3>
-          <p>Generate marketplace-ready listing prompts tuned for Amazon, Shopify, Etsy, or Meesho.</p>
-        </a>
-        <a class="card" href="/tools/seo-content-outline-generator">
-          <div class="icon">📝</div>
-          <h3>SEO &amp; Content Outline Generator</h3>
-          <p>Build a keyword-aware article outline prompt with headings, search intent, and word-count targets.</p>
-        </a>
-        <a class="card" href="/tools/social-caption-generator">
-          <div class="icon">📱</div>
-          <h3>Social Caption &amp; Hook Generator</h3>
-          <p>Get scroll-stopping hook and caption prompts tailored to your platform and tone.</p>
-        </a>
-        <a class="card" href="/tools/ai-automation-idea-finder">
-          <div class="icon">⚙️</div>
-          <h3>AI Automation Idea Finder</h3>
-          <p>Pick your industry and goal to see three ready-made automation ideas with trigger → action steps.</p>
-        </a>
-        <a class="card" href="/tools/workflow-step-planner">
-          <div class="icon">🔗</div>
-          <h3>Zapier / Make Workflow Planner</h3>
-          <p>Stitch together apps into a numbered, exportable workflow plan in seconds.</p>
-        </a>
+          </div><span>Gemini<small>Google</small></span></div>
       </div>
     </div>
   </section>
@@ -370,7 +394,7 @@
   </div>
 </footer>
 
-<script src="assets/js/site.js?v=20261126"></script>
+<script src="assets/js/site.js?v=20261226"></script>
 <script src="assets/js/newsletter.js?v=20261126"></script>
 <script src="assets/js/image-trends-data.js?v=20261126"></script>
 <script src="assets/js/image-trends.js?v=20261126"></script>

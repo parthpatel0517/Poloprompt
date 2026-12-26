@@ -69,7 +69,7 @@
     document.body.removeChild(ta);
   }
 
-  /* Light/dark switch. Dark is the default; the choice is remembered in
+  /* Light/dark switch. Light is the default; the choice is remembered in
      localStorage and applied before first paint by an inline script in each
      page's <head>, so there's no flash of the wrong theme. */
   function initThemeToggle() {
@@ -84,18 +84,18 @@
       '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>';
     var meta = document.querySelector('meta[name="theme-color"]');
     function sync() {
-      var light = root.getAttribute("data-theme") === "light";
-      btn.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+      var dark = root.getAttribute("data-theme") === "dark";
+      btn.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
       btn.title = btn.getAttribute("aria-label");
-      if (meta) meta.setAttribute("content", light ? "#ffffff" : "#0a0c16");
+      if (meta) meta.setAttribute("content", dark ? "#121310" : "#faf8f3");
     }
     btn.addEventListener("click", function () {
-      var light = root.getAttribute("data-theme") !== "light";
-      if (light) root.setAttribute("data-theme", "light");
+      var dark = root.getAttribute("data-theme") !== "dark";
+      if (dark) root.setAttribute("data-theme", "dark");
       else root.removeAttribute("data-theme");
-      try { localStorage.setItem("pp-theme", light ? "light" : "dark"); } catch (err) { /* storage blocked */ }
+      try { localStorage.setItem("pp-theme", dark ? "dark" : "light"); } catch (err) { /* storage blocked */ }
       sync();
-      trackEvent("theme_toggle", { theme: light ? "light" : "dark" });
+      trackEvent("theme_toggle", { theme: dark ? "dark" : "light" });
     });
     sync();
     nav.insertBefore(btn, nav.querySelector(".nav-toggle"));
