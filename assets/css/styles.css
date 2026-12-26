@@ -588,3 +588,8 @@ pre.output-block{
 .convert-list{margin:0 0 18px;padding-left:1.2em;font-size:.92rem}
 .convert-list li{margin-bottom:.4em}
 .convert-warnings li::marker{color:#f59e0b}
+
+/* ---------- Video story prompt generator ---------- */
+.story-scene{margin-bottom:14px}
+.story-scene h4{margin:0;font-size:.95rem}
+#story-output-wrap h3{margin-top:22px}
