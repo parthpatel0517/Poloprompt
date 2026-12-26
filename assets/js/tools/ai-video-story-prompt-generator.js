@@ -107,6 +107,22 @@
           setting: "the toy shop aisles", camera: "tracking shot following the boy", sound: "laughter, upbeat music" }
       ]
     },
+    uttarayan: {
+      title: "The Uttarayan kite battle", hook: "A rival cut every kite on Uttarayan. Then {N} came up to the terrace.",
+      scenes: [
+        { action: "Early morning on Uttarayan. Every rooftop in the old city is packed and the sky is full of colourful kites. {N} steps onto the tallest terrace holding a large firki spool, while a helper carries a stack of kites behind him.",
+          setting: "old-city rooftops in Gujarat on a clear winter morning, the sky full of paper kites", camera: "wide establishing shot of the rooftops, then a low-angle shot as he arrives", sound: "festive music from speakers, people shouting, wind" },
+        { action: "On the next rooftop, a cocky rival cuts another kite and laughs, pointing at {N}.",
+          setting: "the neighbouring terrace", camera: "medium shot on the rival, then his kite cutting another in the sky", sound: "cheering from his rooftop",
+          line: ["other", "Kai po che! Agla number tera!", "काई पो छे! अगला नंबर तेरा!", "Kai po che! You're next!"], speakerName: "the rival" },
+        { action: "{N} calmly launches a single kite. It climbs high and steady above all the others. He glances at the rival.",
+          setting: "his terrace, the kite rising into a bright blue sky", camera: "slow close-up on his face, then a tracking shot following the kite up", sound: "music drops to a low beat",
+          line: ["char", "Patang meri, aasmaan bhi mera.", "पतंग मेरी, आसमान भी मेरा।", "The kite is mine, and so is the sky."] },
+        { action: "With one smooth pull, {N}'s kite cuts the rival's kite, which drifts away. The whole neighbourhood cheers. {N} hands out kites and chikki to the children on his terrace.",
+          setting: "the rooftops, children gathering around him", camera: "the cut in slow motion, then fast cuts of cheering rooftops, ending on a wide shot", sound: "a huge cheer, festival music kicks back in",
+          line: ["other", "Kai po che!", "काई पो छे!", "Kai po che!"], speakerName: "the whole neighbourhood" }
+      ]
+    },
     newyear: {
       title: "The New Year party", hook: "The New Year party was full. Then {N} arrived.",
       scenes: [

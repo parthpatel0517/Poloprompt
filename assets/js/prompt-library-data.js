@@ -351,6 +351,72 @@ var PROMPT_LIBRARY = [
     prompt: "Using the attached photo of my [ANIMAL AND BREED, e.g. 'beagle'], create a festive Christmas portrait of the same pet. Keep their exact markings, fur colour, eye colour, ear shape and face so I recognise them instantly: [DISTINCT MARKINGS, e.g. 'brown patch over the left eye']. Dress them in [FESTIVE OUTFIT, e.g. 'a small red Santa hat with a white pom-pom' or 'a green knitted sweater with a snowflake pattern'], sitting [POSE, e.g. 'on a plaid blanket'] next to a decorated Christmas tree, with a glowing fireplace and fairy-light bokeh behind them. The pet must stay a real animal: natural anatomy, no human hands or clothing that changes their body shape. Lighting: warm and soft, like a real photo on a 50mm lens. No text. Aspect ratio 4:5."
   },
 
+  // ---------- Uttarayan & Makar Sankranti ----------
+  {
+    id: "utt-wishes-gujarati-hindi-english",
+    category: "Uttarayan & Makar Sankranti",
+    title: "Uttarayan and Makar Sankranti Wishes in Gujarati, Hindi and English",
+    description: "Short, warm Uttarayan wishes for family, friends or customers in three languages, written around your own details instead of the same forward everyone gets.",
+    tags: ["uttarayan wishes", "makar sankranti wishes", "gujarati wishes", "kite festival message", "whatsapp status"],
+    prompt: "Write Uttarayan / Makar Sankranti 2027 wishes from [WHO IS SENDING, e.g. 'our family' or 'Patel Sweets, a sweet shop in Ahmedabad'] to [WHO IT'S FOR, e.g. 'relatives', 'customers']. Give each of these in Gujarati (Gujarati script), Hindi (Devanagari) and English: (1) a WhatsApp message under 40 words, (2) a WhatsApp status line under 12 words, and (3) a formal two-line wish for customers. Use the festival's real imagery: kites, a clear sky, til-gud and chikki, rooftops, the sun's northward journey. Mention these personal details if I give them: [OPTIONAL DETAILS, e.g. 'our new branch opened this year']. Do not invent offers, events or facts. Avoid forwarded-message clichés and keep the Gujarati natural, the way people in Gujarat actually write it. After the messages, list any Gujarati or Hindi words a native speaker should double-check."
+  },
+  {
+    id: "utt-kite-shop-offer-ad",
+    category: "Uttarayan & Makar Sankranti",
+    title: "Uttarayan Offer Ad for a Kite, Sweet or Clothing Shop",
+    description: "WhatsApp, Instagram and in-store poster copy for an Uttarayan offer, with the real deadline as the only urgency.",
+    tags: ["uttarayan offer", "kite shop", "chikki sale", "whatsapp broadcast", "instagram ad"],
+    prompt: "You are a copywriter for small shops in Gujarat. Write Uttarayan offer copy for [SHOP NAME], which sells [PRODUCTS, e.g. 'kites, firki and cotton thread' or 'chikki, til laddoo and undhiyu']. The offer is exactly: [OFFER], valid until [END DATE AND TIME]. Address: [AREA OR ADDRESS]. Write: (1) a WhatsApp broadcast under 60 words in [LANGUAGE, e.g. 'Gujarati' or 'Hinglish'], (2) an Instagram caption whose first line is under 125 characters, and (3) poster text with a headline of 5 words or fewer, the offer in one line and the address and timings. Urgency must come only from the real end date: no 'stock almost gone' or invented prices. If the shop sells thread, do not promote glass-coated, nylon or 'Chinese' manja. End each with one clear action, such as 'Order on WhatsApp: [NUMBER]'."
+  },
+  {
+    id: "utt-reel-ideas-business",
+    category: "Uttarayan & Makar Sankranti",
+    title: "5 Uttarayan Reel Ideas With Shot Lists for a Local Business",
+    description: "Five short Reel ideas for the kite festival that suit your business, each with a hook, a shot list you can film on a phone, on-screen text and a caption.",
+    tags: ["uttarayan reels", "instagram reels ideas", "kite festival video", "small business content", "makar sankranti reel"],
+    prompt: "You are a social media producer for small businesses in India. My business: [BUSINESS AND WHAT IT SELLS], in [CITY]. Give 5 Instagram Reel ideas for Uttarayan / Makar Sankranti that I can film on a phone in one afternoon, without actors or special equipment. For each: a hook for the first 2 seconds, a shot list of 4-6 shots with roughly how long each lasts, on-screen text of 8 words or fewer per shot, a trending-style audio idea described in words (do not name copyrighted songs), and a caption under 100 words with up to 5 relevant hashtags. At least one idea should involve my real customers or staff, if they agree. Do not invent claims about my products or sales numbers; use [ADD DETAIL] where you need a fact I have not given."
+  },
+  {
+    id: "utt-rooftop-party-menu",
+    category: "Uttarayan & Makar Sankranti",
+    title: "Uttarayan Rooftop Party Plan and Menu (Undhiyu, Jalebi, Chikki)",
+    description: "A plan for an Uttarayan terrace day with friends or family: food quantities, a make-ahead timeline, a shopping list and a sensible plan for kites, music and the evening.",
+    tags: ["uttarayan party", "undhiyu", "rooftop party", "makar sankranti menu", "terrace party"],
+    prompt: "You are a practical host who knows Gujarati festival food. Plan an Uttarayan rooftop day for [NUMBER] people (including [CHILDREN OR ELDERS]) from [START TIME] to [END TIME], with a budget of [BUDGET]. Dietary needs: [e.g. 'all vegetarian, two Jain guests, one diabetic']. Give: (1) a menu with the classics people expect, such as undhiyu, puri, jalebi, chikki, til laddoo and seasonal snacks, labelled for any Jain or no-onion-garlic needs; (2) quantities per item for my group; (3) what to cook the day before versus buy ready-made; (4) a shopping list by shop; (5) a timeline for the day, including shade and water breaks; and (6) a short safety list for the terrace: railings, kids near edges, and avoiding glass-coated manja. Keep it within budget and point out anything that may push it over."
+  },
+  {
+    id: "utt-kite-safety-post",
+    category: "Uttarayan & Makar Sankranti",
+    title: "Kite Safety and Bird-Care Awareness Post for Uttarayan",
+    description: "A helpful awareness post for a brand, housing society or school about safe kite flying, protecting birds and two-wheeler riders, without made-up statistics.",
+    tags: ["kite safety", "bird safety uttarayan", "chinese manja", "awareness post", "society notice"],
+    prompt: "You are writing an Uttarayan safety awareness post for [WHO IS POSTING, e.g. 'our housing society', 'a school', 'a local clinic'] in [CITY]. Cover, in a friendly tone: using cotton thread instead of glass-coated, nylon or 'Chinese' manja; keeping children away from terrace edges and roads while chasing kites; two-wheeler riders protecting their necks; and pausing kite flying at the times local bird-rescue groups ask, usually early morning and evening. Include these local details only if I give them: [OPTIONAL: local rule, helpline number, bird-rescue camp address and timings]. Do not invent statistics, laws, fines or phone numbers; if a detail is missing, write [ADD LOCAL DETAIL]. Give: an Instagram or WhatsApp post under 120 words, a 5-point notice-board version, and a one-line status message. Write it in [LANGUAGE]."
+  },
+  {
+    id: "utt-rooftop-kite-photo",
+    category: "Uttarayan & Makar Sankranti",
+    title: "AI Prompt for an Uttarayan Rooftop Kite Photo From Your Selfie",
+    description: "Turns your own photo into a bright Uttarayan picture: you on a terrace flying a kite in a sky full of kites, keeping your face exactly the same.",
+    tags: ["uttarayan photo", "kite festival ai image", "rooftop photo", "ai image prompt", "gemini photo edit"],
+    prompt: "Using the attached photo, create a photo of the same person celebrating Uttarayan on a rooftop terrace in [CITY, e.g. 'old Ahmedabad']. Keep their face, skin tone, hairstyle, body shape and expression exactly as in the photo. Show them [POSE, e.g. 'holding a firki spool in one hand and pulling the kite string with the other, laughing'], wearing [OUTFIT, e.g. 'a white kurta with a bright bandhani dupatta'] and [OPTIONAL: a cap and sunglasses]. Background: a clear blue winter morning sky filled with dozens of colourful diamond-shaped paper kites, neighbouring rooftops with families flying kites, a few strings of festive flags. Light: warm low morning sun from one side, crisp and natural, like a real phone photo taken on a sunny day. No text, no logos, no extra limbs. Aspect ratio [RATIO, e.g. '4:5' or '9:16' for a status]."
+  },
+  {
+    id: "utt-greeting-poster",
+    category: "Uttarayan & Makar Sankranti",
+    title: "AI Prompt for a Happy Uttarayan or Makar Sankranti Greeting Poster",
+    description: "An image prompt for a festival greeting poster with clean, correctly spelled English text and space to add Gujarati or Hindi text yourself.",
+    tags: ["happy uttarayan", "makar sankranti poster", "greeting card", "festival poster", "ai text in image"],
+    prompt: "Design a festival greeting poster. Show this text exactly, spelled correctly and nothing else: '[LINE 1, e.g. Happy Uttarayan]' and, smaller, '[LINE 2, e.g. From Shah Family]'. Typography: bold, friendly letters, perfectly legible, with no extra words or random characters. Scene: a bright blue sky full of colourful paper kites with curving strings, a rising winter sun, and a row of old-city rooftops at the bottom, with small decorative til-gud and chikki elements in one corner. Style: [STYLE, e.g. 'vibrant flat illustration' or 'warm photographic']. Leave a clear empty band [WHERE, e.g. 'at the top'] so I can add Gujarati or Hindi text myself later. Colours: [PALETTE, e.g. 'saffron, sky blue and magenta']. Aspect ratio [RATIO, e.g. '1:1' or '9:16']. If the text cannot be rendered exactly, leave the text area empty instead of guessing."
+  },
+  {
+    id: "utt-product-kite-poster",
+    category: "Uttarayan & Makar Sankranti",
+    title: "AI Prompt to Put Your Product in an Uttarayan Kite Scene",
+    description: "For sellers: places your real product photo in a festive Uttarayan sky scene for posts and ads, keeping the product's label, colour and shape accurate.",
+    tags: ["product poster", "uttarayan ad image", "ecommerce festival", "ai product photo", "kite festival"],
+    prompt: "Using the attached product photo of [PRODUCT, e.g. 'our 500 g box of peanut chikki'], create a festive Uttarayan ad image. The product must stay exactly as in the photo: same packaging, label text, logo, colours, size and proportions, with nothing redrawn or misspelled. Place it [PLACEMENT, e.g. 'on a wooden terrace ledge in the foreground'] with soft morning sunlight. Behind it: a bright blue sky full of colourful paper kites with strings, a firki spool and a few loose kites lying near the product, and a softly blurred old-city rooftop skyline. Keep the product sharp and the hero of the image, taking up about [SIZE, e.g. 'a third'] of the frame. Leave empty space [WHERE] for my offer text. No extra text or logos. Aspect ratio [RATIO, e.g. '1:1' for Instagram, '4:5' for ads]."
+  },
+
   // ---------- Customer Support ----------
   {
     id: "support-macro-refund",

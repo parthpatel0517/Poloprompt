@@ -1042,3 +1042,44 @@ html.festive .logo::after{
 }
 .snow-toggle:hover{color:var(--text);border-color:var(--border-strong)}
 @media (prefers-reduced-motion:reduce){.snow{display:none}}
+
+/* ---------- Uttarayan (html.uttarayan: 8 - 16 Jan) ---------- */
+html:not(.uttarayan) .utt-only{display:none!important}
+html.uttarayan .logo{position:relative}
+html.uttarayan .logo::after{
+  content:"";position:absolute;left:-12px;top:-14px;width:22px;height:30px;pointer-events:none;transform:rotate(-20deg);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 60'%3E%3Cpath d='M22 2L40 22L22 42L4 22Z' fill='%23e4572e'/%3E%3Cpath d='M22 2L40 22H4Z' fill='%23f0b429'/%3E%3Cpath d='M22 2V42M4 22H40' stroke='%23fff' stroke-width='1.5' opacity='.7'/%3E%3Cpath d='M22 42Q16 48 22 52Q28 56 22 60' stroke='%23e4572e' stroke-width='2' fill='none'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.utt-banner{margin-top:12px}
+.utt-banner:hover{border-color:#2b7de9}
+.utt-banner .trend-banner-tag{background:#2b7de9}
+.utt-banner .trend-banner-arrow{color:#2b7de9}
+
+/* Flying kites across the page */
+.kites{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden;opacity:.82}
+.kite{
+  position:absolute;left:0;width:var(--s);height:calc(var(--s) * 1.4);
+  animation-name:kite-drift,none;animation-timing-function:linear;animation-iteration-count:infinite;
+}
+.kite i{
+  position:absolute;inset:0;display:block;animation:kite-bob 4s ease-in-out infinite;
+  animation-name:kite-bob;animation-timing-function:ease-in-out;transform-origin:50% 100%;
+}
+.kite i::before{
+  content:"";position:absolute;left:50%;top:0;width:calc(var(--s) * .72);height:calc(var(--s) * .72);margin-left:calc(var(--s) * -.36);
+  transform:translateY(calc(var(--s) * .14)) rotate(45deg);border-radius:2px;
+  background:
+    linear-gradient(135deg,transparent 48.5%,rgba(255,255,255,.75) 48.5% 51.5%,transparent 51.5%),
+    linear-gradient(45deg,transparent 48.5%,rgba(255,255,255,.75) 48.5% 51.5%,transparent 51.5%),
+    linear-gradient(135deg,color-mix(in srgb,var(--c) 70%,#fff) 50%,var(--c) 50%);
+  box-shadow:0 8px 14px -8px rgba(0,0,0,.35);
+}
+.kite i::after{
+  content:"";position:absolute;left:50%;top:calc(var(--s) * .95);width:12px;height:calc(var(--s) * .5);margin-left:-6px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 30'%3E%3Cpath d='M6 0Q0 7 6 14Q12 21 6 30' stroke='%23888' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+@keyframes kite-drift{
+  0%{translate:-12vw 4vh}25%{translate:22vw -2vh}50%{translate:52vw 5vh}75%{translate:80vw -3vh}100%{translate:112vw 3vh}
+}
+@keyframes kite-bob{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.kites{display:none}}
