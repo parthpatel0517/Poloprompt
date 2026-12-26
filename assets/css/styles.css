@@ -800,3 +800,110 @@ pre.output-block{
   .sheru-floor{bottom:0;width:200px;margin-left:-100px}
   .sheru-coin{width:36px;height:36px;font-size:1rem;left:calc(var(--x) * .8 + 6%)}
 }
+
+/* =========================================================
+   3D motion layer (html.fx is set by fx3d.js; without it,
+   or with reduced motion, everything is static and visible)
+   ========================================================= */
+
+/* Drifting colour shapes behind every page */
+html.fx body::before,html.fx body::after{
+  content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;
+  width:46vmax;height:46vmax;opacity:.5;will-change:transform;
+}
+html.fx body::before{left:-14vmax;top:-12vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--brand) 22%,transparent),transparent);animation:fx-drift-a 26s ease-in-out infinite alternate}
+html.fx body::after{right:-16vmax;bottom:-18vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 26%,transparent),transparent);animation:fx-drift-b 32s ease-in-out infinite alternate}
+html.fx body{background-color:transparent}
+@keyframes fx-drift-a{to{transform:translate(18vmax,14vmax) scale(1.15)}}
+@keyframes fx-drift-b{to{transform:translate(-20vmax,-12vmax) scale(1.1)}}
+
+/* Scroll reveal: rise and un-tilt into place */
+html.fx .reveal{
+  opacity:0;translate:0 34px;scale:.97;
+  transition:opacity .7s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1),scale .8s cubic-bezier(.2,.7,.2,1);
+  transition-delay:calc(var(--i,0) * 70ms);
+}
+html.fx .reveal.in{opacity:1;translate:0 0;scale:1}
+
+/* 3D tilt cards with glare and a popping icon */
+html.fx a.card,html.fx .steps li,html.fx .tilt{
+  transform:perspective(900px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg)) translateZ(0);
+  transform-style:preserve-3d;
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .2s,
+             opacity .7s cubic-bezier(.2,.7,.2,1),translate .8s cubic-bezier(.2,.7,.2,1),scale .8s cubic-bezier(.2,.7,.2,1);
+  transition-delay:0s,0s,0s,calc(var(--i,0) * 70ms),calc(var(--i,0) * 70ms),calc(var(--i,0) * 70ms);
+}
+html.fx a.card:hover,html.fx .steps li:hover,html.fx .tilt:hover{
+  transform:perspective(900px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg)) translateZ(14px);
+  transition-duration:.12s,.35s,.2s,.7s,.8s,.8s;
+  box-shadow:var(--shadow-lift),0 30px 50px -30px color-mix(in srgb,var(--brand) 55%,transparent);
+}
+html.fx a.card::after,html.fx .steps li::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.55),transparent 42%);
+  opacity:0;transition:opacity .3s;mix-blend-mode:soft-light;
+}
+html.fx a.card:hover::after,html.fx .steps li:hover::after{opacity:1}
+html.fx a.card .icon,html.fx .steps li::before{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+html.fx a.card:hover .icon{transform:translateZ(36px) rotate(-6deg) scale(1.08)}
+html.fx a.card:hover h3{transform:translateZ(20px)}
+html.fx a.card h3{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+html.fx .steps li:hover::before{transform:translateZ(30px) rotateY(360deg);transition-duration:.8s}
+/* Image cards clip their thumbnails, which flattens 3D; keep their tilt, skip the pop. */
+html.fx a.image-trend-card{transform-style:flat}
+
+/* 3D press buttons */
+.btn-primary{box-shadow:0 4px 0 color-mix(in srgb,var(--brand) 55%,#000),0 12px 22px -10px color-mix(in srgb,var(--brand) 75%,transparent)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 0 color-mix(in srgb,var(--brand) 55%,#000),0 18px 26px -12px color-mix(in srgb,var(--brand) 75%,transparent)}
+.btn-primary:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--brand) 55%,#000),0 6px 12px -8px color-mix(in srgb,var(--brand) 75%,transparent)}
+.btn-secondary{box-shadow:0 3px 0 var(--border-strong)}
+.btn-secondary:hover{transform:translateY(-2px);box-shadow:0 5px 0 var(--border-strong)}
+.btn-secondary:active{transform:translateY(2px);box-shadow:0 1px 0 var(--border-strong)}
+.footer-newsletter .btn-primary{box-shadow:0 4px 0 #000}
+.theme-sheru .btn-primary{box-shadow:0 4px 0 #9a6a00,0 12px 24px -10px rgba(240,180,41,.7)}
+
+/* Homepage hero: 3D scene behind the optimizer card */
+.hero-visual{position:relative;perspective:1300px;--px:0;--py:0}
+.hero-visual .demo-card{
+  transform-style:preserve-3d;
+  transform:rotateY(calc(-9deg + var(--px) * 14deg)) rotateX(calc(5deg - var(--py) * 10deg));
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .7s,translate .8s,scale .8s;
+}
+html.fx .hero-visual .demo-card{animation:fx-card-bob 7s ease-in-out infinite}
+@keyframes fx-card-bob{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.hero-visual .demo-card::after{transform:translateZ(-50px)}
+.hero-visual .demo-before{transform:translateZ(26px)}
+.hero-visual .demo-checks{transform:translateZ(40px)}
+.hero-visual .demo-after{transform:translateZ(54px);box-shadow:0 20px 30px -18px rgba(0,0,0,.5)}
+.hero-visual .demo-label,.hero-visual .demo-foot{transform:translateZ(18px)}
+.scene3d{position:absolute;inset:-40px -30px;pointer-events:none;transform-style:preserve-3d}
+.scene3d > *{position:absolute;transform-style:preserve-3d;
+  translate:calc(var(--px) * var(--d,20) * 1px) calc(var(--py) * var(--d,20) * 1px);transition:translate .4s ease-out}
+.cube{--s:64px;width:var(--s);height:var(--s);top:-6px;left:-18px;--d:-60}
+.cube-spin{position:absolute;inset:0;transform-style:preserve-3d;animation:fx-cube 14s linear infinite}
+.cube-spin i{
+  position:absolute;inset:0;border-radius:12px;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--brand) 85%,#fff),var(--brand));
+  border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 0 18px rgba(0,0,0,.18);
+}
+.cube-spin i:nth-child(1){transform:translateZ(32px)}
+.cube-spin i:nth-child(2){transform:rotateY(180deg) translateZ(32px)}
+.cube-spin i:nth-child(3){transform:rotateY(90deg) translateZ(32px);filter:brightness(.85)}
+.cube-spin i:nth-child(4){transform:rotateY(-90deg) translateZ(32px);filter:brightness(.85)}
+.cube-spin i:nth-child(5){transform:rotateX(90deg) translateZ(32px);background:var(--accent)}
+.cube-spin i:nth-child(6){transform:rotateX(-90deg) translateZ(32px);filter:brightness(.7)}
+@keyframes fx-cube{from{transform:rotateX(-22deg) rotateY(0)}to{transform:rotateX(-22deg) rotateY(360deg)}}
+.ring3d{width:150px;height:150px;right:-24px;bottom:30px;--d:50}
+.ring3d::before{
+  content:"";position:absolute;inset:0;border-radius:50%;
+  border:12px solid var(--accent);border-top-color:color-mix(in srgb,var(--accent) 60%,#fff);border-bottom-color:color-mix(in srgb,var(--accent) 70%,#000);
+  animation:fx-ring 9s linear infinite;
+}
+@keyframes fx-ring{from{transform:rotateX(68deg) rotateZ(0)}to{transform:rotateX(68deg) rotateZ(360deg)}}
+.orb{border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 6%,color-mix(in srgb,var(--c,var(--brand)) 80%,#fff) 18%,var(--c,var(--brand)) 55%,color-mix(in srgb,var(--c,var(--brand)) 60%,#000));box-shadow:0 18px 26px -14px rgba(0,0,0,.45)}
+.orb-a{width:46px;height:46px;left:44%;top:-30px;--c:var(--hot);--d:-35;animation:fx-orb 6s ease-in-out infinite}
+.orb-b{width:28px;height:28px;left:-30px;bottom:60px;--c:var(--accent);--d:70;animation:fx-orb 7.5s ease-in-out infinite reverse}
+.orb-c{width:18px;height:18px;right:10%;top:12%;--d:90;animation:fx-orb 5s ease-in-out infinite}
+@keyframes fx-orb{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@media (max-width:960px){.hero-visual{margin-top:34px}.scene3d{inset:-20px -6px}.ring3d{width:110px;height:110px;right:-10px}.cube{left:6px;top:-14px}.orb-a{left:auto;right:16%;top:-34px;width:36px;height:36px}}
+@media (prefers-reduced-motion:reduce){.hero-visual .demo-card{transform:none}}
